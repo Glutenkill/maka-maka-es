@@ -1,0 +1,64 @@
+c10m00|Christine «¡Guerrero de la leyenda! Bienvenido.|Estará cansado. Tome esta fruta...»⏎<04>
+c10m01| Por alguna razón, <07> no pudo negarse...
+c10m02|Christine «Oye, chiquitín... ♥♥ Con ese equipo puesto te vas a cansar.|Quítatelo y relájate... ♥»⏎<04>
+c10m03| <07> se quitó todo el equipo que llevaba...
+c10m04|Christine «Oye, chiquitín... ♥♥ Tienes calor, ¿no? ¿Y si te quitas esa ropita...? ♥»⏎<04>
+c10m05|«¡Jo, jo, jo, jo! ¡No soy Christine! ¡Soy Baseran, la hechicera! ¡Mira que enseñarle tus vergüenzas al enemigo! ¡Qué tonto eres! ¡Quédate así bailando en pelotas!»
+c10m06|Christine «Oye, ¿es que no te gusto? ¡Toma esta fruta!»⏎<04>
+c10m07|«Parece que me has descubierto. ¡No soy Christine! ¡Soy Baseran, la hechicera! ¡Vete al infierno!»
+c10m08|Baseran «¡Grrr! ¡Que hayan roto mi hechizo...!|¡Agh...! ¡Aaagh...!»
+c10m09|<10:06>Michi «¡<07>, estás bien...!»
+c10m10|<10:02><08> «¡Qué alivio...!»
+c10m11|<10:05>UruUru Boy «Yo estaba tranquilo.»
+c10m12|<10:03>Johnny «¡Oh! ¡Sois vosotros! ¿Qué os pasa? ¡Tenéis mala cara!|¡Bien! ¡Os daré mi «Bola Vigor», remedio secreto chino de 3000 años!»
+c10m13|<10:03>Johnny «Ya veo, así que es eso... Cynthia está en esta habitación. Estaba hecha polvo, daba pena verla.»
+c10m14|<10:07>Cynthia «¡Qué ilusión! ♥♥ ¡Cariñín! ♥♥ ¡Has venido a verme! ♥♥♥♥♥|¿Eh? ¿El colgante? ¡Por mi cariñín ♥♥ lo que sea! ¡Al fin y al cabo, mi cariñín y yo hasta celebramos la «boda»!»
+c10m15|<08> «¡¿Qué?! ¡¿Qué significa esto?! ¡¿?! ¡¿?! ¡¿?! ¡¿?!»
+c10m16|<07> «......»
+c10m17|<10:07>Cynthia «¡Somos una parejita de miel! ♥♥»
+c10m18|<08> «¡¿En serio?! ¡¿Es verdad, <07>?!»
+c10m19|<07> «.........................|.........................»
+c10m20|<08> «¡<07>, eres un idiota! ¡Paso de ti!»
+c10m21|<10:06>Michi «¡Eh! ¡¿Qué haces?! ¡Corre detrás de <08>!»
+c10m22|<10:06>Michi «¡<07>! ¡Lo primero es parar el aparato Mijicyber! ¡Olvídate de <08> por un tiempo!»
+c10m23|<10:07>Cynthia «¡Tranquilos! ¡Yo cuidaré de mi cariñín!»
+c10m24|<10:05>UruUru Boy «Parece que Cynthia también será de ayuda. ¡Vamos juntos!»
+c10m25|<10:07>Cynthia «¡Qué ilusión! ♥♥ ¡No me separaré nunca de mi cariñín!»
+c10m26|     ¡Cynthia se une al grupo!
+c10m27|<10:03>Johnny «¡No te preocupes, <07>! ¡Yo iré a buscar a <08>! Tú encárgate del aparato Mijicyber. ¡Hasta luego!»
+c10m28|<10:06>Michi «¡Vamos, deprisa! ¡<07>!»
+c10m29|«¿Eh? ¿N-no será usted... el señor <07>...?|Le echaba tanto de menos... que salí de viaje... Por fin se ha cumplido mi deseo...»
+c10m30|<07> «¿Eh?......!»
+c10m31|<10:07>Cynthia «¡Cariñín! ♥♥ ¡Te quieroooo! ♥♥»
+c10m32|<10:03>Johnny «¡Dejadme esto a mí! ¡Venga, huid!»
+c10m33|<10:03>Johnny «¡Venga, huid!»
+c10m34|<10:07>Cynthia «¡Cariñín! ♥♥ ¡Espéraaame! ♥♥»
+c10m35|«¡Qué groseros...! Esta señora es la reina de esta ciudad...»
+c10m36|Christine «¡No pasa nada, aya!»
+c10m37|«Soy Christine... ¿Es usted el «guerrero de la leyenda»?|Quiero hablarle del Imperio Makamaka. Aquí no puedo. Venga luego a mi castillo. Solo puedo hablar con el «guerrero de la leyenda», así que venga solo, por favor.»
+c10m38|«Muchas gracias. Soy Christine, la reina de esta ciudad. ¡Como agradecimiento, tome esta fruta!»⏎<04>
+c10m39|Christine «Adelante, sírvase. ♥»
+c10m40|Christine «Vaya, parece que no le gusta. Perdone... Pero no tiene muy buena cara...»
+c10m41|Christine «Supongo que ya lo sabrá: quienes me tenían encerrada aquí son los del Imperio Makamaka. El Imperio realiza experimentos malignos en una gran fábrica al este de esta ciudad...|¡Por favor! ¡Destruya la «Fábrica Secreta» del Imperio Makamaka!|Hay un método algo brusco pero eficaz para entrar en la «Fábrica Secreta». Suba a la azotea de esta torre. Yo iré antes. Hasta ahora...»
+c10m42|Christine «Le estaba esperando. Métase dentro de este cañón, por favor.»
+c10m43|Christine «¿Está preparado?»
+c10m44|«¡Ja, ja, ja, ja! ¡Soy el capitán del Imperio Makamaka que protege esta «Fábrica Secreta»! ¡La investigación del Dr. Makamaka ya está terminada! ¡Pronto se pondrá en marcha el aparato Mijicyber! ¡Para celebrarlo, os haré picadillo!»
+c10m45|«¡Cof! ¡Ugh...! ¡Pero nadie puede detener el aparato Mijicyber! ¡Ja, ja, ja, ja! ¡Cof! ¡Cof, cof!»
+c10m46|«Gracias, viajeros. Pero ya es tarde... El aparato Mijicyber se ha puesto en marcha... Pronto se desbordará el Rayo Mijicyber y todos se convertirán en hombres pulga...»
+c10m47|«Escuché a escondidas a los del Imperio Makamaka...|Para detener el aparato Mijicyber hay que echar el «Mineral Giga» en ese reactor... Pero el Imperio Makamaka ha destruido todos los «Minerales Giga» del mundo...»
+c10m48|«Hace tiempo oí que... en una gran isla muy al oeste... en un castillo llamado «Castillo Nangoku» hay muchos «Minerales Giga»... Esa isla aún debería estar fuera del alcance del Imperio Makamaka...»
+c10m49| ¡Cataplán!
+c10m50|«¡Ah! ¡Esos son soldados del Imperio Makamaka! ¡Lo han oído todo y se nos adelantarán al «Castillo Nangoku»!»
+c10m51|«¡Por favor! ¡Id al «Castillo Nangoku» del oeste y proteged el último «Mineral Giga»!»
+c10m52|<10:06>Michi «¡Bien! ¡El aparato Mijicyber se ha parado!»
+c10m53|<10:05>UruUru Boy «¡Hemos frenado la ambición del Imperio Makamaka...!»
+c10m54|<10:07>Cynthia «¡Enhorabuena, cariñín! ♥♥»
+c10m55|<10:06>Michi «¿Eh? ¡<07>! ¡Está sonando el Timbre de Mensajes! ¿No será el Dr. Pascal?»
+c10m56| <07> sacó el Timbre de Mensajes del bolsillo.
+c10m57|Voz de Pascal «¡<07>! ¡<07>! Por fin hemos analizado la «ecuación científica» del Dr. Yan. El aparato Mijicyber se completa al final metiendo el «Mineral Giga»...|Sin el «Mineral Giga», el aparato Mijicyber no funciona del todo.|!!!!!!!!!!!!!!!!!!!!!!!!|¡¿Q-qué?! ¡¿Cómo?! ¡¿Que habéis metido el «Mineral Giga» en el reactor?! ¡E-e-e-esto es terrible!»
+c10m58|«¡Ja, ja, ja, ja! ¡Idiotas! ¡Éramos soldados del Imperio Makamaka!|Nos costaba conseguir el último «Mineral Giga», ¡y vosotros nos lo habéis traído! ¡Pronto el Rayo Mijicyber inundará el mundo entero! ¡Ja, ja, ja, ja!»
+c10m59|<10:06>Michi «¡Q-qué desastre!»
+c10m60|UruUru Boy «¡H-hay que pararlo!»
+c10m61|<10:07>Cynthia «¡Cariñín!»
+c10m62|<10:06>Michi «¡¿Qué ha pasado?!»
+c10m63|Cynthia «Parece que estamos bien...»

@@ -1,0 +1,64 @@
+c05m00|  «Las pozas misteriosas»⏎ Si te mojas con el agua rosa, te vuelves mujer. Con el agua azul, recuperas tu forma...
+c05m01| «El agua de la cascada se ha secado»
+c05m02|«Al norte de esta ciudad, en la cima del monte Atlas, hay un viejo castillo llamado Castillo Garuru... Dicen que allí vive un monstruo...»
+c05m03|«¡Qué miedo! ¡Yo lo vi! Un monstruo peludo que pone los pelos de punta rondando por aquí...»
+c05m04|«¡Dicen que el monstruo del Castillo Garuru come personas! ¡Qué miedo!»
+c05m05|«¡Aaah! Bajo la luz... de la luna llena... la gente... se convierte en lobo... ¡Aaah! ¡Aaah!»
+c05m06|«Desde que fue al Castillo Garuru, mi hija no dice más que tonterías. ¿Qué le pasará?»
+c05m07|«¡Abracadabra! Para vencer al hombre lobo hace falta la legendaria «Espada de Plata»... Peeero solo el guerrero de la leyenda puede desenvainarla...»
+c05m08|«De pequeña oí que en la cueva al norte de la ciudad está la legendaria «Espada de Plata».»
+c05m09|«Hmm... Hace tiempo, un hombre llamado Makamaka investigaba algo por aquí cerca... Los restos de su laboratorio deberían seguir dentro del monte Atlas...»
+c05m10|«Un científico llamado Yan, muy amigo del Dr. Makamaka, debería seguir viviendo en una cabaña del monte...»
+c05m11|«¡Los «botamochi» de aquí están para chuparse los dedos!»
+c05m12|         «Aldea de Mishippy»
+c05m13|«¡Somos los Exploradores del Tesoro! Esto es un viejo laboratorio. Pero parece que ya nadie lo usa...»
+c05m14|«¡Cada uno de nosotros busca su propio tesoro! ¡No le tenemos miedo a nada!»
+c05m15|«¡Somos los Exploradores del Tesoro! ¡Qué raro! Vinimos a este castillo por los rumores de un monstruo peludo... pero parece que aquí no está.»
+c05m16|«¿Es verdad que cerca de este castillo hay un templo con mucha historia?»
+c05m17|«Dicen que el monstruo del Castillo Garuru aparece en las noches de luna llena...»
+c05m18|«Todavía falta mucho para la luna llena...»
+c05m19|«¡Dicen que el gran Buda de este templo esconde en algún sitio un tesoro llamado «Piedra Lunar»!»
+c05m20|«Lo que más le gusta al gran Buda son los «botamochi». ¡Si se los ofreces, se pone contentísimo!»
+c05m21|«Los libros del monje son tan difíciles que no entiendo nada...»
+c05m22|«Soy el monje de este templo. Rezo por las almas de los que murieron atacados por el monstruo del Castillo Garuru.|¿El Dr. Yan? Lo conozco. Debería vivir en la cabaña que hay bajando desde el templo... Pero últimamente no lo veo.|¿Y si lo ha matado el monstruo del Castillo Garuru...?»
+c05m23|«¡Parecéis muy cansados del largo viaje! ¡Descansad, por favor!»
+c05m24|«¡Volved cuando queráis!»
+c05m25| «Usando la Piedra Lunar a la entrada del Castillo Garuru, brillará la luz de la luna llena...»
+c05m26| «Hay un altar para poner ofrendas.»
+c05m27|«¡Esa es la «Espada de Plata»! ¡Solo el «guerrero de la leyenda» puede desenvainarla!»
+c05m28|Exploradores «¡Guerrero de la leyenda! ¡Sigue luchando por la justicia en tu aventura!»
+c05m29|«Que el mundo viva en paz...»
+c05m30|«He tenido un sueño muy raro. Un día el Imperio Makamaka nos atacaba de repente y... ¡Kyaaa! ¡Qué miedo...!»
+c05m31|«¡Con lo peligroso que está el mundo, lo mejor es quedarse encerrado en casa!»
+c05m32|«Quiero salir a jugar, pero mamá no me deja...»
+c05m33|«¡Yo acabaré con el Imperio Makamaka!»
+c05m34|«Siento una presencia siniestra viniendo del sur de esta aldea... Ojalá sean imaginaciones mías...»
+c05m35|«Ya me apetece respirar aire fresco.»
+c05m36|«La princesa Christine de la ciudad de New Queen es muy bondadosa.»
+c05m37|«Esta es la aldea de Dofukou.»
+c05m38|«¡En la ciudad de New Queen, al suroeste, va a empezar pronto el carnaval!»
+c05m39|«¡Oinc, oinc! ¡Los humanos se han convertido en pulgas de agua!»
+c05m40|«¡El Imperio Makamaka atacó de repente! ¡Oiiinc!»
+c05m41|«¡Oinc, oinc! ¡Parece que las mujeres y los niños se han refugiado en el sótano!»
+c05m42|«¡Oinc! ¡Parece que ese rayo raro solo afecta a los humanos! ¡Oiiinc!»
+c05m43|«¡Tengo hambre, oinc! ¡No hay humanos que nos den de comer, oinc!»
+c05m44|«Pulgui, pulgui... Pulgui, pulgui...»
+c05m45|«¡N-no quiero convertirme en un hombre pulga...! ¡Ah, ah, aaah...!»
+c05m46|«Un día llegó de repente el Imperio Makamaka y nos convirtió a todos en... ¡Ah, ah, aaah...!»
+c05m47|«¡Buaaa! ¡A papá y a mamá los han convertido en hombres pulga!»
+c05m48|«¡Cuando sea mayor me haré muy fuerte y vengaré a todos!»
+c05m49|«En la colina al sur de esta aldea parece que hay una «Fábrica Experimental Secreta» del Imperio Makamaka. Allí investigan a los terribles hombres pulga...»
+c05m50|«Un día llegó de repente el Imperio Makamaka y convirtió a la gente de la aldea en hombres pulga... ¡Han usado nuestra aldea para sus experimentos!»
+c05m51|«La princesa Christine de la ciudad de New Queen es muy bondadosa.|Seguro que ella ayudaría a los débiles.»
+c05m52|«¡Por favor! ¡Tened piedad! ¡Aquí solo hay mujeres, niños y ancianos!|¿Eh? ¿No sois del Imperio Makamaka? ¡Menos mal! Creía que nos iban a convertir otra vez en hombres pulga...»
+c05m53|«Estamos preparando el carnaval. Hay muchas sorpresas, ¡así que solo puede pasar el personal autorizado!»
+c05m54|«Este año el baile se celebrará en el gran salón recién construido.»
+c05m55|         «Ciudad de New Queen»
+c05m56|     «¡Bienvenidos a Game Fantasia!»
+c05m57|«¡Bienvenidos a Game Fantasia! Aquí podéis jugar a 3 juegos. Seguid por las escaleras del fondo.»
+c05m58|«Este es el castillo de la princesa Christine. No se puede entrar sin permiso.»
+c05m59|«Siempre jugamos aquí.»
+c05m60|«¿Juegas con nosotras?»
+c05m61|«¡Ji, ji, ji! ¿No habrá nada divertido que hacer?»
+c05m62|«Esto es el convento.»
+c05m63|«¡Es carnaval! ¡Carnaval! ¡Ha llegado la temporada de carnaval!»

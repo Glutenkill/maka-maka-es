@@ -1,0 +1,64 @@
+c04m00|«Mi marido fue a escondidas a ese jardín de flores y le cayó un castigo: lleva postrado en la cama desde entonces. ¡Menudo hombre!»
+c04m01|«Uuuh... El beso del hada de las flores... Beso... beso... Lerolero...»
+c04m02|«Hmm... Antes ahí no había ningún jardín de flores...»
+c04m03|«Ese jardín de flores es el jardín del demonio... Todo el que lo pisa se queda atontado...»
+c04m04|«¿Ah, sí? ¿Has ido a ese jardín de flores?»⏎<04>
+c04m05|«Para ir al monte Atlas hay que pasar por ese jardín de flores...»
+c04m06|«La abuela Ume, la más anciana de la ciudad, decía algo sobre ese jardín de flores...»
+c04m07|«A la abuela Ume le encantan las aguas termales. Hoy también habrá ido a las termas.»
+c04m08|«Dicen que las termas del este de la ciudad son muy buenas para la salud...|La posada «Furyukaku» de allí es de las de toda la vida. ¡Un sitio estupendo!»
+c04m09|«Hmm... Antes ahí no había ningún jardín de flores... ¿Eh? ¿Que ya no está? Hmm...»
+c04m10|«¡¿Qué?! ¡¿Habéis vencido al monstruo del jardín de flores?! ¡Quién lo diría, con esas pintas...!»
+c04m11|«Fuisteis vosotros quienes acabasteis con el monstruo del jardín de flores...|¡Seguro que sois los guerreros elegidos!»
+c04m12|         «Ciudad de Nago»
+c04m13|«¡Por fin mi marido ha espabilado y se ha puesto a trabajar!»
+c04m14|«Estas termas al aire libre son mixtas. Dentro de la posada hay baños para mujeres.»
+c04m15|«¡Baños mixtos! ¡Baños mixtos!»
+c04m16|«Esto es la gloria... la gloria... Qué agua más buena...»
+c04m17|«¡Ji, ji! ¡Las termas son divertidas!»
+c04m18|«Hay pocas chicas jóvenes...»
+c04m19|«Al este de aquí hay una ciudad solo de mujeres... Esa ciudad es un poco rara...»
+c04m20|«Dicen que en la posada «Furyukaku» buscan cocinero...|Como es una posada de solera, hace falta un cocinero muy hábil.»
+c04m21|«Ojalá pudiera entrar en los baños de mujeres... Si pudiera convertirme en mujer... ¿No habrá alguna manera...?»
+c04m22|«He oído que en la posada «Furyukaku» está el legendario cuchillo «Masamune»... Dicen que un cocinero novato ni siquiera puede tocarlo...»
+c04m23|«Soy fan de la abuela Ume... Pero le da vergüenza entrar en los baños mixtos. Seguro que está en los de mujeres. Qué pena... qué pena...»
+c04m24| «Ciudad de Ouedo, barrio de las termas»
+c04m25|«Ay, qué termas más buenas.»
+c04m26|«Me da la sensación de que hay un hombre cerca... ¿Serán imaginaciones mías?»
+c04m27|«En esta posada la comida es riquísima y el baño es estupendo... ¡Es el paraíso!»
+c04m28|«Yo soy Ume... Sí... ¿Lo del jardín de flores? Allí vive un monstruo. Si de verdad queréis vencerlo, os daré mi «Rosario Namuami».|El «Rosario Namuami» tiene un poder misterioso que sella la magia de los monstruos. Está en esa cesta, lleváoslo.»
+c04m29|«¡Qué ajetreo! Llevar la cocina yo solo es durísimo. ¿No habrá algún buen cocinero por ahí?»
+c04m30|«¿Les gusta el «Furyukaku»? Pónganse cómodos.»
+c04m31|«Bienvenidos. Para alojarse, a la derecha.|Si solo quieren bañarse en las termas, sigan por la izquierda...»
+c04m32| <07> y los demás intentaron coger el «Masamune», pero no hubo manera de tocarlo.
+c04m33|«Masa ha salido a comprar ingredientes.»
+c04m34|<10:04>Masa «¡Anda! ¡Si sois <07> y los demás! ¡Ahora estoy muy ocupado entrenando! ¡Cuidaos mucho!»
+c04m35|«¿Eh? ¡Qué raro! ¡Hay un hombre! Esta ciudad es solo de mujeres.»
+c04m36|«¡Los hombres son lo peor! ¡Siempre pensando en guarradas!»
+c04m37|«Esta ciudad vive en paz gracias al gobierno de la reina Ramone. ¡Viva la reina Ramone!»
+c04m38|«¡La reina Ramone odia a los hombres! Quiere crear una ciudad feliz solo de mujeres...»
+c04m39|«¡Vivan las mujeres! ¡Viva la reina Ramone!»
+c04m40|«A mí no me disgustan los hombres...|¡Ay! Si la reina Ramone me oye, me mata...»
+c04m41|«Snif... La verdad es que... soy un hombre... Quiero volver a ser un hombre...»
+c04m42|«Al este de esta ciudad hay una poza misteriosa bajo una cascada... Pero ahora allí está el castillo de la reina Ramone.»
+c04m43|«Al este de la ciudad hay desde siempre dos pozas misteriosas...|Una te convierte en mujer si te mojas con su agua... y la otra te devuelve a tu forma original...»
+c04m44|«Un día llegó la reina Ramone y construyó un castillo junto a las pozas misteriosas... Nos convirtió en mujeres con el agua de la poza... y se quedó con la ciudad...»
+c04m45|«Ramone es una esbirra del Imperio Makamaka. Con solo mujeres es más fácil gobernar.|Como nos han convertido a todos en mujeres, no tenemos más remedio que obedecerla...»
+c04m46|«Quiero volver a ser hombre... Quiero vencer a Ramone y conseguir el agua de la poza que te devuelve a la normalidad...»
+c04m47|«¡Admiro muchísimo a Michi, la jefa de la banda...!»
+c04m48|«¿Adónde habrá ido Michi, la jefa de la banda? Últimamente está muy pensativa...»
+c04m49|«¡Michi es de fiar! ¡Conoce esta zona de cabo a rabo!»
+c04m50|<10:0A>«Soy Lala. Ahora mismo me gusta alguien... aunque no es correspondido...»
+c04m51|<10:0A>Lala «¡¿Qué?! ¡¿Una carta de amor de Michi?! ¡Ay, qué hago!|Yo también la quería en secreto... Pero antes la ciudad debe recuperar la paz...|¡Ah, esperad un momento! Llevadle también una carta mía a Michi, por favor.»
+c04m52| <07> y los demás recibieron la «Carta de Lala»...
+c04m53|Lala «Ay... Y yo que creía que era un amor no correspondido... ¡Parece un sueño!»
+c04m54|«¡Gracias a vosotros la ciudad ha vuelto a la normalidad! Gracias...»
+c04m55|«¡Gracias! ¡Gracias a vosotros he vuelto a ser hombre! ¡Me voy ahora mismo a ligar con chicas!»
+c04m56|«¡Las soldados se fueron corriendo en cuanto supieron que habían derrotado a la reina Ramone!»
+c04m57|«A la poza misteriosa le queda muy poca agua... Quizá se seque pronto...»
+c04m58|«Por fin he vuelto a ser hombre... Bueno, ¿y si me voy a ver a las colegialas...?»
+c04m59|«Gracias a que vencisteis a la reina Ramone, la ciudad es libre. ¡Muchísimas gracias!»
+c04m60|«Me alegro de ser hombre otra vez... pero no me habría importado seguir siendo mujer un poco más. ¡Qué pena! ♥»
+c04m61|«¡Que Michi se haya declarado a esa niñata de Lala...! ¡Qué disgusto...!»
+c04m62|         «Ciudad de Pink Lily»
+c04m63|«Este es el castillo de la reina Ramone. ¡La reina odia a los hombres! ¡Fuera! ¡Largo de aquí!»

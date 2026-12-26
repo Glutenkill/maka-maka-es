@@ -1,0 +1,64 @@
+c03m00|«He oído que en la isla del lago hay una cueva llena de tesoros...|Pero ese lago es de lava, así que no hay quien entre.»
+c03m01|«A veces se oyen voces muy animadas desde esa isla... ¿Habrá alguien?»
+c03m02|«¡Bienvenidos al Hotel Otari!»
+c03m03|«¡Bienvenidos! Si desean alojarse, díganselo al encargado de al lado.»
+c03m04|«Sí. Al sur de aquí hay una ciudad portuaria.|Desde allí se puede ir al continente del monte Atlas.»
+c03m05|«Muchos viajeros fueron al puerto de Sanport para cruzar al continente del oeste, pero todos vuelven... ¿Por qué será?»
+c03m06|«Mi hermana tuvo la mala idea de ir al puerto de Sanport... ¡Snif...!»
+c03m07|«Esto es la arena de combate. ¡Hoy también hay combates!»
+c03m08|«¡Bien! ¡En el combate de mañana participaré yo!»
+c03m09|«Dicen que a quien venza a Rad el Ogro le darán la «Flauta de Oro» que guarda la familia de Michael, el capo de la ciudad.»
+c03m10|«¡Yo tampoco me rendiré...! Ñam... ñam...»
+c03m11|«¡Las mujeres también pueden combatir!|¡Dicen que la «Flauta de Oro» del premio suena de maravilla!»
+c03m12|«Esta es la casa de Michael, el capo de la ciudad. El señor Michael dice que no quiere ver a nadie...»
+c03m13|«Dicen que Michael fue al puerto de Sanport y se le hinchó la cara...|Por lo visto, solo habla con quien tenga la misma herida en el alma...»
+c03m14|«¡Eh! ¡Ya empieza el combate!»
+c03m15|«¡Hala! ¡Hala! ¡Menudo combate! ¡Rad el Ogro es muy fuerte!»
+c03m16|«¿No habrá nadie capaz de vencer a Rad el Ogro...?»
+c03m17|«¡Kyaaa! ¡No puede ser! ¡No me lo creo! Rad el Ogro es fortísimo, ¡pero qué cara tiene también!»
+c03m18|«¡Pasen, pasen! ¡Hoy Rad el Ogro también acepta cualquier desafío!»
+c03m19|«Esto es la enfermería. Aquí curamos a los heridos en los combates.»
+c03m20|         «Ciudad de Monte Chicago»
+c03m21|«Los que quieran combatir, entren por aquí.|Para combatir hace falta el permiso de Michael, el capo de la ciudad y dueño de esta arena. Su casa está en el bosque, al sur de aquí.»
+c03m22|«Los que quieran ver los combates, entren por aquí.»
+c03m23|«Rad el Ogro fue luchador profesional, campeón mundial de boxeo y es décimo dan de kárate... En fin, que es brutal. Todos los que lucharon con él acabaron medio muertos...»
+c03m24|«Usted es <07>, ¿verdad? El señor Michael ya nos ha hablado de usted. ¡Adelante!»
+c03m25|«Solo puede combatir una persona. ¿Quién va a combatir?»
+c03m26|«¡Oh! Tú también tienes la cara hinchada como el jefe Michael... Entonces seguro que el jefe te recibirá...»
+c03m27|«Soy Michael, el capo de esta ciudad. ¡Con esta cara hinchada me da vergüenza ir por la calle!|Hmm, hmm. ¡Tienes una cara de tipo duro!|¡Participa en el combate! Te doy permiso. ¡Intenta vencer a Rad el Ogro!»
+c03m28|Michael «¡Dicen que has machacado a Rad el Ogro! ¡Eres un fenómeno! La «Flauta de Oro» del premio es vuestra. ¡Cuidadla bien!»
+c03m29|«Pues adelante, pasen.»
+c03m30|«<09>, ¿ya ha vuelto en sí? ¡A ver si la próxima vez hay más suerte!»
+c03m31|«¡Vamos! ¡Ahí, ahí!»
+c03m32|«¡Ánimo!»
+c03m33|«¡Kyaaa! ¡No puede ser! ¡Qué maravilla! Ese luchador está bastante bueno, ¿eh? ♥»
+c03m34|«Ahora hay un combate en curso, no se puede participar.»
+c03m35|«¡Dicen que el otro día Rad el Ogro perdió contra un aficionado! Ojalá lo hubiera visto...»
+c03m36|«¡Pasen! ¡Ya empieza un combate emocionante!»
+c03m37|«¡Bien! ¡Yo también me esforzaré para ser campeón!»
+c03m38|«¡Las mujeres también pueden combatir!»
+c03m39|«El barco al continente del oeste sale de esta ciudad, pero...»
+c03m40|«Últimamente una vieja llamada la Vieja Bofetones está arrasando la ciudad... ¡Al parecer es una espía del Imperio Makamaka!»
+c03m41|«¡Soy adivino! Venga, os voy a leer el futuro.|¡Abracadabra, patachín!|Mejor no subáis al barco... Si lo intentáis, os pasará una desgracia.»
+c03m42|«Todos en la ciudad dicen que es mejor no subir al barco... ¿Por qué será...?»
+c03m43|     «Puerto de Sanport»
+c03m44|«Lo siento, viajeros. El motor se ha averiado y el barco no puede zarpar...»
+c03m45|«Antes era adivino, ¡pero ahora soy un simple viejo!»
+c03m46|«¡Hace tiempo que no se ve a la Vieja Bofetones! ¿Adónde habrá ido?»
+c03m47|«¡Oh! Tú también tienes la cara hinchada... Intentamos curarlo, pero no hay manera...»
+c03m48|«¡Al doctor también le atizó la Vieja Bofetones!»
+c03m49|«¡Oh! Tú también tienes la cara hinchada como nosotros...|Desde siempre se dice que para curar la cara hinchada hay que echarse el «Agua Bendita de Ran», pero...»
+c03m50|«¡Ay! Si tuviéramos el «Agua Bendita de Ran»... Pero el único que sabe dónde está|es un personaje misterioso al que llaman Donburi.»
+c03m51|«Tú también eres de los nuestros... Si al menos estuviera Donburi...»
+c03m52|«¡Uaaala! ¡Menuda cara hinchada!»
+c03m53|«Buuh... buuh... El pequeño lago al este de la ciudad... el lago... el lago......»
+c03m54|«¡A-así ya no podré casarme nunca! ¡¿Qué hago?!»
+c03m55|«¡Dicen que Donburi es un hombre muy bondadoso!»
+c03m56|«Esto es el hospital. Ahora mismo está lleno de pacientes.|Si contraes alguna enfermedad rara, ven a vernos.»
+c03m57|«¡Vaya! ¡Pobrecito...! ¡Pase, pase!»
+c03m58|«Esta es la mansión del señor Michael. ¡El señor Michael no recibe a nadie!|¿Eh? ¿Es usted un conocido suyo? ¡Disculpe! ¡Pase, pase!»
+c03m59|Michael «¡Hola, <07>! ¡Mira, mi cara ha vuelto a la normalidad! ¿Qué tal? Soy bastante guapo, ¿eh?»
+c03m60|«Dicen que por aquí vive el legendario Donburi, pero yo nunca lo he visto...»
+c03m61|«Ayer conocí a un tipo muy curioso. Dice que siempre se echa la siesta por aquí... Le gusta la música y decía que quería oír una melodía bonita.»
+c03m62|«Tened cuidado... Si entráis en el jardín de flores del oeste, por algún motivo os entra una modorra muy agradable...»
+c03m63|«¡El monte Atlas está muy al norte del jardín de flores!»

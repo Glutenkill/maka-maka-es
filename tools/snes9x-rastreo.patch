@@ -1,0 +1,69 @@
+diff --git a/dma.cpp b/dma.cpp
+index 95cb1a9..2458e4e 100644
+--- a/dma.cpp
++++ b/dma.cpp
+@@ -55,7 +55,8 @@ bool8 S9xDoDMA (uint8 Channel)
+ 	CPU.CurrentDMAorHDMAChannel = Channel;
+ 
+     SDMA	*d = &DMA[Channel];
+-
++	{ extern uint32 *g_seq; extern long g_seq_n, g_seq_max;
++	  if (g_seq && g_seq_n+3<g_seq_max){ g_seq[g_seq_n++]=0xFFFFFFFFu; g_seq[g_seq_n++]=((uint32)d->ABank<<16)|d->AAddress; g_seq[g_seq_n++]=((uint32)d->BAddress<<24)|(d->TransferBytes&0xffff)|((uint32)PPU.VMA.Address<<0 &0)|0; g_seq[g_seq_n++]=PPU.VMA.Address; } }
+ 	// Check invalid DMA first
+ 	if ((d->ABank == 0x7E || d->ABank == 0x7F) && d->BAddress == 0x80 && !d->ReverseTransfer)
+ 	{
+diff --git a/getset.h b/getset.h
+index bd3b365..0199e1d 100644
+--- a/getset.h
++++ b/getset.h
+@@ -55,6 +55,8 @@ static inline int32 memory_speed (uint32 address)
+ 	return (TWO_CYCLES);
+ }
+ 
++extern uint8 *g_trace_rom; extern long g_trace_len; extern uint32 *g_seq; extern long g_seq_n, g_seq_max;
++extern int g_seq_pc; static inline void trace_seq(long off){ if(g_seq && g_seq_n+1<g_seq_max){ g_seq[g_seq_n++]=(uint32)off; if(g_seq_pc) g_seq[g_seq_n++]=0xFE000000u|(Registers.PBPC&0xffffff);} }
+ inline uint8 S9xGetByte (uint32 Address)
+ {
+ 	int		block = (Address & 0xffffff) >> MEMMAP_SHIFT;
+@@ -65,6 +67,7 @@ inline uint8 S9xGetByte (uint32 Address)
+ 	if (GetAddress >= (uint8 *) CMemory::MAP_LAST)
+ 	{
+ 		byte = *(GetAddress + (Address & 0xffff));
++		if (g_trace_rom) { long off=(GetAddress + (Address & 0xffff)) - Memory.ROM; if (off>=0 && off<g_trace_len){ if(g_trace_rom[off]<255) g_trace_rom[off]++; trace_seq(off);} }
+ 		addCyclesInMemoryAccess;
+ 		return (byte);
+ 	}
+@@ -204,6 +207,7 @@ inline uint16 S9xGetWord (uint32 Address, enum s9xwrap_t w = WRAP_NONE)
+ 	if (GetAddress >= (uint8 *) CMemory::MAP_LAST)
+ 	{
+ 		word = READ_WORD(GetAddress + (Address & 0xffff));
++		if (g_trace_rom) { long off=(GetAddress + (Address & 0xffff)) - Memory.ROM; if (off>=0 && off+1<g_trace_len){ if(g_trace_rom[off]<255) g_trace_rom[off]++; if(g_trace_rom[off+1]<255) g_trace_rom[off+1]++; trace_seq(off|0x80000000u);} }
+ 		addCyclesInMemoryAccess_x2;
+ 		return (word);
+ 	}
+diff --git a/libretro/libretro.cpp b/libretro/libretro.cpp
+index 3d092cf..130664d 100644
+--- a/libretro/libretro.cpp
++++ b/libretro/libretro.cpp
+@@ -2686,3 +2686,11 @@ void S9xAutoSaveSRAM()
+ {
+     return;
+ }
++
++uint8 *g_trace_rom=0; long g_trace_len=0;
++extern "C" RETRO_API void trace_set(uint8*p,long n){g_trace_rom=p;g_trace_len=n;}
++uint32 *g_seq=0; long g_seq_n=0,g_seq_max=0;
++extern "C" RETRO_API long seq_set(uint32*p,long n){long r=g_seq_n;g_seq=p;g_seq_max=n;g_seq_n=0;return r;}
++extern "C" RETRO_API void ppu_info(int *o){ o[0]=PPU.BGMode; for(int i=0;i<4;i++){o[1+i*4]=PPU.BG[i].SCBase;o[2+i*4]=PPU.BG[i].NameBase;o[3+i*4]=PPU.BG[i].SCSize;o[4+i*4]=PPU.BG[i].BGSize;} o[17]=Memory.FillRAM[0x212c]; o[18]=Memory.FillRAM[0x212d];}
++int g_seq_pc=0;
++extern "C" RETRO_API void seq_pc(int v){ g_seq_pc=v; }
+diff --git a/libretro/link.T b/libretro/link.T
+index 9e82b5d..ab638d4 100644
+--- a/libretro/link.T
++++ b/libretro/link.T
+@@ -1,4 +1,4 @@
+ {
+-   global: retro_*;
++   global: retro_*; trace_set; seq_set; ppu_info; seq_pc;
+    local: *;
+ };

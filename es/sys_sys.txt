@@ -1,0 +1,150 @@
+sys000|Hab.
+sys001|Ver
+sys002|Info
+sys003|Obj.
+sys004|Muta
+sys005|Equ.
+sys006|Ir
+sys007|<01>ORDENES<02>
+sys008|=
+sys009|=
+sys010|=
+sys011|=
+sys012|=
+sys013|¿De quién?
+sys014|¿A quién?
+sys015|¿En quién?
+sys016| lleva demasiadas cosas.⏎¿Lo cambias por otra cosa?»⏎<04>
+sys017|Usa Dar Tira
+sys018|Mutación 1▶
+sys019|Mutación 2▶
+sys020|Mutación 3▶
+sys021|Mutación 4▶
+sys022|¡Faltan <53><4F>!
+sys023|¿Quién?
+sys024|¿A quién?
+sys025|¿De quién?
+sys026|Arma 
+sys027|Ropa 
+sys028|Acc.1
+sys029|Acc.2
+sys030|Ar▶
+sys031|Ro▶
+sys032|Ⅰ▶
+sys033|Ⅱ▶
+sys034|※Nada
+sys035|<01>ATQ   DEF VEL<02>
+sys036|▼    ▼    ▼
+sys037|     
+sys038|Datos Salud
+sys039|Orden  
+sys040|Cambiar
+sys041|Tipo:
+sys042|Oficio:
+sys043|Vida ant.:
+sys044|Atq.  Def Vel.
+sys045|<47><4F>:
+sys046|<53><4F>:
+sys047|=
+sys048|<47><4F>:   /
+sys049|<53><4F>:   /
+sys050|Eq.:Arma▶
+sys051|Ropa▶
+sys052|Acc.Ⅰ▶
+sys053|Acc.Ⅱ▶
+sys054|Resi:Cal  Frí  Ele  Ment
+sys055|=
+sys056|<01>NIV<02>
+sys057|<01>ATQ<02>
+sys058|<01>DEF<02>
+sys059|<01>VEL<02>
+sys060|<01>MAX<02>
+sys061|Estado:
+sys062|1.
+sys063|2.
+sys064|3.
+sys065|4.
+sys066|  EQUIPO  
+sys067|
+sys068| Armas y ropa
+sys069|    Armas    
+sys070|     Ropa    
+sys071|▼ Ropa ▼
+sys072|▼ Armas ▼
+sys073|Vend
+sys074|Comp
+sys075| M É D I U M 
+sys076|Acta
+sys077|Cura
+sys078|  DEPÓSITOLo guardado 
+sys079|=
+sys080|Deja
+sys081|Saca
+sys082| P O S A D A 
+sys083|T A S A D O R
+sys084|  B A Z A R  
+sys085|   Objetos   
+sys086| Accesorios  
+sys087|▼ Acces. ▼
+sys088|▼ Objetos ▼
+sys089|Sí     No
+sys090|Obj.
+sys091|Estudiante
+sys092|Estudiante
+sys093|Aventurero
+sys094|Cocinero
+sys095|Justiciero
+sys096|Macarra
+sys097|P. isleña
+sys098|Capo
+sys099|G. mítico
+sys100|Pr. Shaba
+sys101|Pr. Nyaba
+sys102|Filósofo
+sys103|Samurái
+sys104|UruUru King
+sys105|Enfermera
+sys106|Sumotori
+sys107|Gánster
+sys108|????????
+sys109|<01>KO<02>
+sys110|<01>LETAL<02>
+sys111|<01>VENEN<02>
+sys112|<01>GRIPE<02>
+sys113|        
+sys114|Pueblo
+sys115|Nangoku
+sys116|Volcán
+sys117|Tiramy
+sys118|Saien
+sys119|Chicago
+sys120|Sanport
+sys121|Nago
+sys122|Ouedo
+sys123|PinkLily
+sys124|Mishippy
+sys125|NewQueen
+sys126|Kansas
+sys127|C.Shaba
+sys128|Al barco
+sys129|Acc.
+sys130|▼Página sig.▼
+sys131|¡No hay nada que llamar!
+sys132|UruCoche
+sys133|Cohete
+sys134|Fénix
+sys135|Grogui
+sys136|Letal
+sys137|Veneno
+sys138|Resfr.
+sys139|x   
+sys140|<01>MANDO<02>
+sys141|Normal     Flipper    1 mano
+sys142|<01>ELEGIR/    ANULAR/<02>
+sys143|=
+sys144|=
+sys145|=
+sys146|=
+sys147|=
+sys148|<01>FORMACION<02>
+sys149|<01>CAMBIAR GRUPO<02>

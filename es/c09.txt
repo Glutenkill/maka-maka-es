@@ -1,0 +1,64 @@
+c09m00|<10:06>Michi «¡Bien hecho, <07>! ¡Qué crack!»
+c09m01|«¡Oh! ¡La reina Ramone ha muerto! ¡Por fin podremos volver a ser hombres...!»
+c09m02|«Cogeré agua para todos los del pueblo... ¡Gracias, viajeros!»
+c09m03|<10:0A>Lala «¡Michi...!»
+c09m04|<10:06>Michi «¡Lala...! ¡Vamos, mojémonos con el agua de la poza!»
+c09m05|<10:0A>Lala «¡Sí!»
+c09m06|<10:0B>Lala «¡Michi! Tú eres... ¡¿u-un hombre?! ¡¿?! ¡¿?!»
+c09m07|<10:0D>Michi «¡Lala...! ¡¿T-tú también...?! ¡¿?! ¡¿?! ¡¿?!»
+c09m08|<10:0D>Michi «¡Y-y era mi primer amor...!|¡¿E-esto es el amor...?! ¡¿E-esto es la juventud...?! ¡Me haré un macarra! ¡Me haré un macarraaa! ¡O-odio la juventuuud!|¡Ya no vuelvo a ser hombre nunca más!»
+c09m09|<10:0B>Lala «¡Michi!»
+c09m10|UruUru Boy «¡Anda! ¡Ha desaparecido mi pilila...!»
+c09m11|Masa «¡Tranquilo! ¡Solo es un ratito!»
+c09m12|<10:06>Michi «¡Hola, te estaba esperando! Tengo el corazón hecho trizas... ¡Yo también quiero viajar! ¡Venga, llévame contigo! Tengo brazos curtidos en la banda. ¡Te seré útil!»
+c09m13| ¡Michi, la jefa de la banda, se une al grupo!
+c09m14|«¡Somos los Exploradores del Tesoro! ¡Dicen que por aquí hay tesoros a montones! ¡En marcha a explorar el monte Atlas!»
+c09m15|«Diario del Dr. Makamaka»|        Día ♥ del mes ♥|La investigación que llevo con el Dr. Yan está a punto de culminar... Si tiene éxito, el ser humano obtendrá capacidades muy superiores a las actuales...|        Día ▶ del mes ♥|Por fin la investigación entra en su fase final... Pienso probarla en mi propio cuerpo. Si... si fracaso... Me da miedo escribirlo...|        Día ※ del mes ♥|Hoy por fin haré el experimento... Ojalá salga bien...»|  Aquí termina el diario...
+c09m16|«Diario del Dr. Yan»|        Día ※ del mes ♥|¡Qué desgracia! Nuestro experimento ha fracasado...|El Dr. Makamaka ha adquirido capacidades que superan con creces los límites humanos... ¡Pero a la vez se ha apoderado de él un corazón demoníaco!|Su objetivo no es la prosperidad eterna de la humanidad, ¡sino conquistar el mundo! Y quiere hacerme otro experimento terrible...|        Día ! del mes ※|Es inútil... Ya no puedo huir... Caeré en las garras del Dr. Makamaka. Ay... Oigo los pasos del Dr. Makamaka... Yo... yo...|        Día ▶ del mes ※|Ugh... Yo... yo... ¡Odio la luz de la luna...! ¡El Dr. Makamaka sigue con investigaciones aún más terribles para conquistar el mundo! ¡Hay que frustrar su ambición! Es mi deber como amigo...|En secreto seguí investigando con ese fin... Guardé los resultados en un disquete y lo escondí en el armario de esta habitación.|Si lo encuentras, llévaselo a mi amigo el Dr. Arquímedes.|Ah... Otra vez la luz de la luna en mi cuerpo... Ugh... uuugh...»| Aquí termina el diario.
+c09m17|«¡Grrraaah! ¡Soy Garjin, el hombre lobo!|¡La luz de la luna me vuelve loco...! ¡Os devoraré!»
+c09m18|Garjin «¡Ugh...! He... he perdido...»
+c09m19|«Y-yo soy... Yan. Sí, el Yan que se encerró en este monte a investigar con el Dr. Makamaka...|Cuando me baña la luz de la luna, mi cuerpo empieza a cambiar... me convierto en hombre lobo y arraso la aldea... Al amanecer vuelvo a ser Yan... y tiemblo ante mis crímenes... Pero con la luz de la luna vuelvo a ser lobo...|Q-quien me dejó así fue... ¡e-ese Dr. Makamaka...!|Sabía que no escaparía de este destino hasta que llegara el «guerrero de la leyenda» y me venciera... Por fin puedo morir como Yan... ¡Gracias, <07>!|Te daré la llave del sótano del laboratorio. Allí están los viejos diarios del Dr. Makamaka y míos... y el «disquete» con mi investigación...|¡Agh! ¡Aaagh...!»
+c09m20|«¡Grrraaaaah!»
+c09m21|«¡U-uaaah! ¡Socorro! ¡Un hombre se ha convertido en un monstruo peludo al darle la luz!»
+c09m22|«¡Un hombre lobo!»
+c09m23| <07> ofreció los botamochi.
+c09m24| ¡Ñam!
+c09m25| ¡Increíble! ¡Al gran Buda se le han caído los mofletes de gusto!|Y en el moflete hay una piedra reluciente.
+c09m26| <09> tiró con todas sus fuerzas de la «Espada de Plata»...|¡Pero la «Espada de Plata» no se movió ni un milímetro!
+c09m27| <07> tiró con todas sus fuerzas de la «Espada de Plata»...|¡Increíble! ¡Ha desenvainado la «Espada de Plata»!|¡<07> consigue la «Espada de Plata»!
+c09m28|Exploradores «¡Anda! ¿No serás tú... e-e-e-el «guerrero de la leyenda»?»
+c09m29|<10:06>Michi «¡Hala! ¡<07>! ¡Que tú seas el «guerrero de la leyenda»...! ¡Qué fuerte!»
+c09m30|<10:02><08> «Que mi novio... sea el «guerrero de la leyenda»...»
+c09m31|<10:05>UruUru Boy «¡<07>! Siempre creí que eras el «guerrero de la leyenda». Ese título conlleva responsabilidad y orgullo. ¡Sigamos luchando juntos y honrémoslo!»
+c09m32|<10:0C>Pascal «¡Oh, <07>! ¡Estás bien! ¡Qué alegría! ¿Y bien? ¿Has descubierto el secreto del Dr. Makamaka?»
+c09m33|<07> «......»
+c09m34|<10:0C>Pascal «Hmm, hmm... El «disquete», para el Dr. Arquímedes...»
+c09m35|Arquímedes «Veámoslo ahora mismo. Préstame ese «disquete». Lo meteré en el ordenador...»
+c09m36| Por el altavoz se oyó la voz del Dr. Yan.
+c09m37|Yan «¡Ay! ¡El Dr. Makamaka y su corazón demoníaco! Su terrible plan para conquistar el mundo es... disparar por todo el mundo el arma diabólica, el Rayo Mijicyber, y convertir a todos los humanos en pulgas de agua. Su nombre es... ¡Plan Mijicyber!|Ahora está construyendo una fábrica experimental secreta para completar ese plan... Todavía hay tiempo. ¡Uníos, encontrad la «Fábrica Secreta» y destruidla!|Además, dejo anotada en forma de ecuación científica la información sobre el Rayo Mijicyber que inventó el Dr. Makamaka.»
+c09m38|
+c09m39|<10:0C>Pascal «Hmm... ¡Qué plan tan aterrador! Parece que los padres de <07> fueron los primeros sujetos del experimento...»
+c09m40|Arquímedes «Si no hacemos algo pronto, los hombres pulga se multiplicarán y el mundo será del Imperio Makamaka.»
+c09m41|Lorenz «Aun así, qué ecuación tan complicada...»
+c09m42|Pitágoras «Bien, nos volcaremos en resolver esta ecuación científica.»
+c09m43|<10:0C>Pascal «¡He oído que hay un edificio sospechoso en el continente norte, al otro lado del mar desde Saien! ¡Seguro que es la «Fábrica Secreta»!»
+c09m44|Pascal «¡<07>! ¡Sois la única esperanza del mundo! ¡Destruid la «Fábrica Secreta» del Imperio Makamaka...! Ayudaremos en lo que podamos. ¡En cuanto sepamos algo, os avisaremos por el Timbre de Mensajes! ¡Mucho ánimo!»
+c09m45|Hubble «Toda la gente del mundo convertida en hombres pulga... Solo de pensarlo me da escalofríos...»
+c09m46|Democlaus «Hay que detener como sea el «Plan Mijicyber».»
+c09m47|«Usted es el «guerrero de la leyenda», ¿verdad? La princesa Christine nos ha avisado. ¡Pase usted solo, por favor!»
+c09m48|«¡Usted no es el «guerrero de la leyenda»! Que pase delante el guerrero de la leyenda.»
+c09m49|<10:06>Michi «¡Esa Christine es una princesa muy sexy! ¡Qué suerte!»
+c09m50|<10:02><08> «¡Ni se te ocurra ponerme los cuernos!»
+c09m51|<10:05>UruUru Boy «¡Tened cuidado!»
+c09m52|«¡Kyaaa! ¡Va desnudo!»
+c09m53|«¡Se le ve todo! ¡Qué asco!»
+c09m54|«¡Guarro! ¡Guarro!»
+c09m55|<07> «¿? ¿? ¿? ¿?»
+c09m56| <07> está hipnotizado y no puede equiparse nada.
+c09m57|«Ay, pobrecito... Yo te pondré la ropita...»
+c09m58|«Está usted hipnotizado. Yo le liberaré.|¡Uaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaah!»
+c09m59| <07> despierta de la hipnosis.
+c09m60|«Junto al lago al norte de esta ciudad hay un árbol bodhi.|Dicen que si comes un «fruto del bodhi», la hipnosis ya no te afecta.»
+c09m61|<10:06>Michi «¿Qué haces tú por aquí?»
+c09m62|<10:02><08> «¡Qué preocupada estaba!»
+c09m63|<10:05>UruUru Boy «¡Vamos!»

@@ -1,0 +1,64 @@
+c02m00|«¡Shuwa! ¡Rayo Shupapa!»
+c02m01|«Agh... ¡E-el temporizador se agota...!»
+c02m02|«¡Estamos jugando a UruUruman! Pero... ¿UruUruman existe de verdad?»
+c02m03|«En el desierto del oeste hay un sitio con tres rocas en fila. ¡Solemos jugar allí!»
+c02m04|«¡Notición! ¡Dicen que el congreso mundial de científicos se celebrará en esta ciudad!»
+c02m05|«¡Dicen que vendrán a esta ciudad científicos de todo el mundo! ¡Qué pasada!»
+c02m06|«¿Eres científico? No, qué va. ¡Eres muy joven!|¿De verdad vendrán los científicos?»
+c02m07|«¡Qué ajetreo! ¡Qué ajetreo! Tengo que preparar el congreso mundial de científicos...»
+c02m08|«¡Qué hago! El congreso de científicos va a empezar y no ha llegado ni un solo científico. ¿Qué está pasando?»
+c02m09|«Esto es el hospital.»
+c02m10|«¡El congreso mundial de científicos ya ha empezado!»
+c02m11|«¡Qué emoción! ¡Se han reunido montones de científicos famosos en todo el mundo!»
+c02m12|<10:03>Johnny «¡Hombre, sois vosotros! Gracias por venir a verme... Pero todavía no puedo moverme. Perdonad, ¡esforzaos también por mí!|Ah, y dejé todas mis cosas en el depósito. ¡Usadlas si os hacen falta!»
+c02m13|«Johnny está ingresado en la habitación del primer piso.»
+c02m14|<10:0C>Pascal «¡<07>! Siento darte tantos problemas, pero cuento contigo...»
+c02m15|Arquímedes «¡Estoy seguro de que unos valientes como vosotros encontraréis alguna pista!»
+c02m16|Democlaus «En el monte Atlas os esperan muchos peligros... ¡Pero no os rindáis!»
+c02m17|Pitágoras «El Imperio Makamaka quizá intente impedir que vayáis al monte Atlas... ¡Id con cuidado!»
+c02m18|Lorenz «¿Por qué el Dr. Makamaka convertiría así a tus padres? Mmm...»
+c02m19|Hubble «Seguiremos con el congreso buscando una solución. ¡Esperamos vuestras noticias!»
+c02m20|«¡Los doctores que han venido son todos unos señores encantadores! ♥»
+c02m21|«Ugh... De repente apareció un gigantón con la cara llena de cicatrices cosidas... destrozó las casas... nos lanzó por los aires... ¡Agh!»
+c02m22|«El volcán del extremo oeste entró en erupción y se formó un lago de lava. No se puede cruzar con un vehículo normal.»
+c02m23|«S-si pensáis ir al castillo siniestro, mejor no lo hagáis... Allí hay un monstruo descomunal... ¡Agh!»
+c02m24|«Los jóvenes de la aldea formaron una patrulla y se colaron en el castillo siniestro. ¿Estarán bien...?»
+c02m25|«¡Qué miedo! ¡Qué miedo!»
+c02m26|«¡Increíble! ¡Habéis derrotado a ese gigantón!»
+c02m27|«¡Muchas gracias por salvar a los jóvenes de la aldea! ¡Ahora la aldea podrá recuperarse!»
+c02m28|«No quiero volver a pasar por algo así.»
+c02m29|«¡A partir de ahora trabajaremos duro para hacer crecer esta aldea!»
+c02m30|«¡Gracias por salvarnos en el castillo siniestro! ¡Nunca he visto gente tan valiente como vosotros!»
+c02m31|«¡Ay, qué picor! ¡Qué picor! Como he estado congelado tanto tiempo, ¡tengo sabañones por todo el cuerpo!»
+c02m32|«¡¿Qué?! ¡¿Quién eres tú?!»
+c02m33|«¡Mmm! ¡Un intruso!»
+c02m34|«¡Habéis venido a rescatarme! ¡Gracias! Soy un científico llamado Pitágoras. Me raptaron de camino al congreso mundial de científicos y me trajeron aquí...»
+c02m35|«Parece que en el piso de arriba también hay científicos raptados de muy lejos...|Yo también debo asistir al congreso mundial de científicos. ¡Debo darme prisa...!»
+c02m36|«Esta estela parece llevar aquí desde hace mucho... Intentaba descifrarla, pero ¿qué significará? Bah, no es momento para esto. Debo ir corriendo al congreso de científicos... ¡Con permiso!»
+c02m37|«Me obligaban a investigar para el Imperio Makamaka, ¡pero gracias a vosotros podré escapar!»
+c02m38|«¡Aaah! ¡Somos la patrulla de la aldea de Hisansa! ¡Mis c-compañeros...! ¡Los han congelado! Este hielo solo se derrite con el Rayo Shupapa de UruUruman, el héroe legendario...»
+c02m39|          «Aldea de Hisansa»
+c02m40|«¡Oh! ¡Gracias! Parece que en este castillo siniestro hay un monstruo descomunal.»
+c02m41|«Gracias a vosotros nos hemos salvado. ¡Avanzad con cuidado!»
+c02m42|«.....................»
+c02m43|«¡Ja, ja! ¡Me llamo Gorasflautista! ¡Os enviaré al infierno! ¡Allí podréis oír mi flauta a gusto!»
+c02m44|«En las Rocas Trillizas, una flauta misteriosa revelará el planeta natal de UruUru...»
+c02m45|«Oh, esto es... ¡¿la Tierra?! Hacía mucho que no venía a la Tierra...»
+c02m46|«Ay, qué cansancio... Los extraterrestres envejecemos muy deprisa...»
+c02m47|«Ñam, ñam... Ahora que lo pienso, hace tiempo hubo un hombre llamado UruUruman que luchaba por la paz del universo... Últimamente no se oye nada de él. ¿Dónde andará y qué hará...?»
+c02m48|«¿Qué te parece? Mi novia es más guapa cuanto más la miras, ¿verdad?»
+c02m49|«Abuelito... la próxima vez vayamos de cita a la nebulosa de Andrómeda.»
+c02m50|«Esto es la Torre UruUru... Solo pueden entrar los del clan UruUru.»
+c02m51|«Dicen que hace poco se ha instalado un demonio en lo alto de la torre...|Y que el demonio quiere exterminar al clan UruUru...»
+c02m52|«Aunque sea mayor, ¡hay que mantenerse en forma! ¡A correr! ¡A correr! ¡Hop, hop!»
+c02m53|«En el subsuelo del planeta UruUru vivía otra especie distinta a la nuestra...»
+c02m54|«En algún sitio debería estar el «Anillo de Plasma», que sirve para llamar a UruUruman...»
+c02m55|«Antiguamente, si alzabas el «Anillo de Plasma» en el centro de la plaza, aparecía UruUruman transformado...»
+c02m56|«El pozo del fondo de la sala es muy profundo. Tened cuidado de no caeros...»
+c02m57|«¡Oh! ¡Sois del clan UruUru! ¡Adelante, pasad!»
+c02m58|«¡Hip! ¡Je, je, je...! El licor de la Tierra está buenísimo... ¿No habrá por aquí alguna chica guapa...?»
+c02m59|«Esta es la estatua de UruUruman de joven.»
+c02m60|«Esta es la estatua de UruUru King, el más fuerte de la historia de UruUru.»
+c02m61|«Esta es la estatua de UruUru Queen, la mujer más bella de la historia de UruUru.»
+c02m62|«Hay la cáscara de algún huevo. Parece que dentro no hay nada.»
+c02m63|«¡Dicen que con el UruUru Móvil, el coche legendario, se puede cruzar hasta un lago de lava!»

@@ -1,0 +1,64 @@
+c17m00| «Esto es el Castillo Nangoku en la década de 1800»
+c17m01|«¡Dicen que el «pedernal» que usa la mujer de Gen hace que el corazón arda en llamas!»
+c17m02|«¡Dicen que la mujer de Gen el carpintero, cuando su marido sale a trabajar, lo despide golpeando el «pedernal»!»
+c17m03|«¡Que te vaya bien, cariño!»
+c17m04|Gen «¡Oh! ¡Hoy el «pedernal» también me sienta de maravilla!|¡Arde, arde! ¡Me arde el corazón! ¡Ay, quema!»
+c17m05|«¡C-cariño!»
+c17m06|«Cariño, ¿te has quemado?»
+c17m07|Gen «¡Oh! ¡Ya lo creo que quemaba!»
+c17m08|«Casi quemo a mi querido marido. ...Pero tiré ese «pedernal» al estanque, ¡así que ya no lo usaré más!»
+c17m09|Gen «¡Soy Gen el carpintero! ¡No quiero volver a ver un «pedernal» en mi vida!»
+c17m10|Fénix «...¡Oh! ¡¿Qué es esto?! Esta sensación... oh, oh, oh... ¡Arde, arde! ¡Me arde el corazón!»
+c17m11|Papá «¡Hijo mío! ¡Buaaa! ¡Quiero volver a ser humano!»
+c17m12|Mamá «¡<07>! ¡Soy yo! ¡Mamá! ¡Eres nuestra única esperanza! ¡Haz algo, por favor!»
+c17m13|«¡<07>...! ¡<07>...!»
+c17m14|«Soy tu vida anterior... Charme, príncipe de los Shabashaba, que prosperaron en la Tierra hace miles de millones de años...! ¡Ahora el mundo está al borde de la destrucción por culpa de la banda de Makamaka...! ¡Levántate, <07>!|Yo también luché arriesgando mi vida cuando una tribu demoníaca estuvo a punto de destruir a los Shabashaba...! Ese valor y ese orgullo deben de haberse transmitido hasta ti a través de cientos de millones de años...|¡Solo tú puedes salvar el mundo! ¡Lucha, <07>!»
+c17m15|«¡Soy yo! Tu vida anterior... ¡el príncipe Charme!|La batalla será larga y dura... ¡pero tú, <07>, guerrero de la leyenda, seguro que vencerás al Dr. Makamaka! ¡<07>! ¡Reúne valor y lucha junto a tus compañeros!»
+c17m16| «¡Ja, ja, ja, ja, ja, ja!»
+c17m17|«¡No digas tonterías, Charme! ¿Que fuiste un guerrero valiente? ¡No me hagas reír! ¡Charme! ¡Eras un príncipe cobarde que temía la batalla y huía a esconderse! ¡Ja, ja, ja, ja! ¡Imbécil! ¡Por tu cobardía cayeron los Shabashaba...! ¡Toma esto!»
+c17m18|Charme «¡N-no es verdad! ¡Yo jamás fui un cobarde!»
+c17m19|«¡Ja, ja, ja, ja, ja! ¡<07>! ¡Tu vida anterior era un príncipe cobarde! ¡Tú también cargas con esa maldición! ¡Guerrero de la leyenda, no me hagas reír! ¡Ja, ja, ja, ja! ¡Ja, ja, ja, ja!»
+c17m20|<10:09>Sera «<07>... Johnny... ¡No olvidaré que me salvasteis! ¡Ánimo también en el mundo de fuera! ♥»
+c17m21|<10:03>Johnny «Je, je... ¡Que me anime una chica tan mona me da un poco de vergüenza!»
+c17m22|<10:09>Sera «¡¿Eh?! ¡¿Mona yo?! ¡Qué ilusión! ¡Es la primera vez que me lo dicen!|¡Ya sé! Como agradecimiento, haré que podáis hablar con los animales... ¡Cerrad los ojos un momento! ♥»
+c17m23|<05> ¡<07> ha aprendido el idioma de los animales!<06>
+c17m24|Fénix «¡Hala, ya hemos llegao...! Si vais al sureste hay un pueblo, así que mejor id allí primero... ¡Venga! Yo daré otra vueltecita y volveré a la isla... ¡Hasta otra, chiquillos!»
+c17m25|
+c17m26|Fénix «G-gracias a vosotros he vuelto a volar...|¡No me arrepiento de nada en esta vida!»
+c17m27|«...... Gracias... Fénix...»
+c17m28|Fénix «¡Venga! ¡Voy a romper la barrera del castillo de Makamaka! ¡Agarraos fuerte!»
+c17m29|«¡¡¡¿?!!! ¡F-Fénix!»
+c17m30|Voz de Makamaka «¡Ja, ja, ja, ja! ¡<07>! ¿Vienes a entregarme tu vida? ¡Ja, ja, ja, jaaa!»
+c17m31|«¡Je, je, je...! Yo soy Makamaka.|He superado con creces las capacidades humanas...!|¡Un hombre con el poder de un dios y el corazón de un demonio...!|¡Qué necios sois al desafiarme...!|¡Venid, mocosos!»
+c17m32|Garon «Ya veo... Qué pena...»
+c17m33|Garon «¡Oh! ¡Gracias! ¡Cuento contigo!»
+c17m34|Garon «Pues cuento contigo.»
+c17m35|
+c17m36|«¡Vivan los Nyabanyaba!»
+c17m37|Charme «¡Gracias, <07>! ¡Ha sido gracias a ti! Iremos delante al castillo de los Shabashaba. Quiero darte las gracias, así que ven luego.»
+c17m38|«El señor Corneore cree que la fuerza lo es todo.|Ojalá se diera cuenta de que en el mundo hay cosas más importantes...»
+c17m39|«¡La «Ametralladora Divina» que tanto aprecia el señor Corneore es la bomba! ¡Con ella dejas al enemigo como un colador!»
+c17m40|«En el hospital del puerto de Sanport hay una enfermera guapísima llamada Nastasha.»
+c17m41|«Ojalá me cuidara la señorita Nastasha...»
+c17m42|«¡En cualquier época, el entrenamiento es imprescindible!»
+c17m43|«Un, dos... Un, dos...»
+c17m44|«Dicen que el capo, Corneore, está loquito por Nastasha, la del puerto... Es un secreto, no se lo digas a nadie.»
+c17m45|«El capo de esta ciudad es el señor Bidou Corneore...|Al capo lo llaman «el Padrino» y su nombre es conocido en todo el mundo.»
+c17m46|«¡El señor Corneore es un gánster valiente que no se arredra ante ningún enemigo!»
+c17m47|«¡Todos somos de la familia del capo!»
+c17m48|«¡Subiremos a lo más alto junto al capo!»
+c17m49|«¿Eh? Parece que no sois de esta época...»
+c17m50|«¡No será ese señor la reencarnación del señor Corneore...!»
+c17m51|«Esta es la mansión del capo. ¡Solo pueden entrar los de la familia! ¡Venga, largo! ¡Largo!»
+c17m52|«¿Eh? Ese jovencito... se parece un poco al capo.|¡D-disculpe! Le anunciaré, ¿su nombre...?»
+c17m53|<10:08>«Michael.»
+c17m54|«El capo le recibirá. ¡Pase, por favor!»
+c17m55|«¡Hombre! ¡Bienvenido! ¡Soy el capo de esta ciudad, Bidou Corneore!|¡Así que tú eres Michael...!|La verdad es que estoy pensando en retirarme. Quiero dejarle a alguien mi «Ametralladora Divina»... ¡Michael! ¿No te gustaría disparar la Ametralladora Divina?»⏎<04>
+c17m56|Corneore «Ya veo... Pues adiós...»
+c17m57|Corneore «Pero esta ametralladora solo la puede dominar un gánster valiente de verdad... ¡Michael! Pondré a prueba tu valor. ¡Justo ahora unos monstruos raros se han instalado en la torre de la ciudad! ¡Ve tú solo y dales una paliza!|¡Ah! A tus compañeros me los quedo de rehenes. ¡Ve tú solo!»
+c17m58|«¡Ánimo!»
+c17m59|Corneore «¡Michael! ¡Has llegado hasta aquí tú solo! ¡Eres un gánster valiente! ¡Te daré mi «Ametralladora Divina»! ¡Desmádrate a gusto y no desmerezcas ser la reencarnación del Padrino!»
+c17m60|«¡Enhorabuena, Michael!»
+c17m61| «Esto es la ciudad de Monte Chicago en la década de 1920»
+c17m62|«¡Bah! ¡Los hombres no son rival! ¡Los tumbo de un bofetón!»
+c17m63|«Nastasha, la enfermera de este hospital, es amable con todo el mundo... Es un verdadero ángel...»

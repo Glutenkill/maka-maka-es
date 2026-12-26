@@ -1,0 +1,183 @@
+entry000|ABCDE FGHIJ KLMNO PQRST UV
+entry001|WXYZÑ ÁÉÍÓÚ Ü¿¡!? .,-'+ ()
+entry002|                          
+entry003|                0123456789
+entry004|♥~!?-  .ⅠⅡ…   ab  Bor  Fin
+entry005|abcde fghij klmno pqrst uv
+entry006|wxyzñ áéíóú ü¿¡!? .,-'+ ()
+entry007|                          
+entry008|                0123456789
+entry009|♥~!?-  .ⅠⅡ…   AB  Bor  Fin
+entry010|Vida 1
+entry011|Vida 2
+entry012|Vida 3
+entry013|Vida 4
+entry014|Continuar vida
+entry015|Copiar vida
+entry016|Borrar vida
+entry017|Sin usar.
+entry018|¿Dónde la copio?
+entry019| se borrará.⏎¿Seguro?<04>
+entry020| se ha perdido!
+entry021| se perderá.⏎¿Copiar de todos modos?<04>
+entry022| copiada.
+entry023|Héroe   : 
+entry024|Novia   : 
+entry025|Técnica : 
+entry026|Jugador : 
+entry030|¡Los datos están dañados!
+entry032|A
+entry033|B
+entry034|C
+entry035|D
+entry036|E
+entry037|F
+entry038|G
+entry039|H
+entry040|I
+entry041|J
+entry042|K
+entry043|L
+entry044|M
+entry045|N
+entry046|O
+entry047|P
+entry048|Q
+entry049|R
+entry050|S
+entry051|T
+entry052|U
+entry053|V
+entry054|W
+entry055|X
+entry056|Y
+entry057|Z
+entry058|Ñ
+entry059|Á
+entry060|É
+entry061|Í
+entry062|Ó
+entry063|Ú
+entry064|Ü
+entry065|¿
+entry066|¡
+entry067|!
+entry068|?
+entry069|.
+entry070|,
+entry071|-
+entry072|'
+entry073|+
+entry074|(
+entry075|)
+entry076| 
+entry077| 
+entry078| 
+entry079| 
+entry080| 
+entry081| 
+entry082| 
+entry083| 
+entry084| 
+entry085| 
+entry086| 
+entry087| 
+entry088| 
+entry089| 
+entry090| 
+entry091| 
+entry092| 
+entry093| 
+entry094| 
+entry095| 
+entry096| 
+entry097| 
+entry098| 
+entry099| 
+entry100| 
+entry101| 
+entry102| 
+entry103| 
+entry104| 
+entry105| 
+entry106| 
+entry107| 
+entry128|a
+entry129|b
+entry130|c
+entry131|d
+entry132|e
+entry133|f
+entry134|g
+entry135|h
+entry136|i
+entry137|j
+entry138|k
+entry139|l
+entry140|m
+entry141|n
+entry142|o
+entry143|p
+entry144|q
+entry145|r
+entry146|s
+entry147|t
+entry148|u
+entry149|v
+entry150|w
+entry151|x
+entry152|y
+entry153|z
+entry154|ñ
+entry155|á
+entry156|é
+entry157|í
+entry158|ó
+entry159|ú
+entry160|ü
+entry161|¿
+entry162|¡
+entry163|!
+entry164|?
+entry165|.
+entry166|,
+entry167|-
+entry168|'
+entry169|+
+entry170|(
+entry171|)
+entry172| 
+entry173| 
+entry174| 
+entry175| 
+entry176| 
+entry177| 
+entry178| 
+entry179| 
+entry180| 
+entry181| 
+entry182| 
+entry183| 
+entry184| 
+entry185| 
+entry186| 
+entry187| 
+entry188| 
+entry189| 
+entry190| 
+entry191| 
+entry192| 
+entry193| 
+entry194| 
+entry195| 
+entry196| 
+entry197| 
+entry198| 
+entry199| 
+entry200| 
+entry201| 
+entry202| 
+entry203| 
+entry204| 
+entry205| 
+entry206| 

@@ -1,0 +1,64 @@
+c18m00|«Dicen que Corneore, el capo de la ciudad vecina del norte, llegó a ser capo él solito en una sola generación...»
+c18m01|«Dicen que la ciudad de Monte Chicago, al norte, la controla el Padrino, Bidou Corneore...»
+c18m02|«¡Buaaa! ¡Buaaa! ¡Esa chica me ha atizado un bofetón!»
+c18m03|«Los cuidados de Nastasha, la enfermera de este hospital, son los mejores. Dicen que su técnica secreta, el «Meneíto del Amor», resucita hasta a los muertos...»
+c18m04| «Esto es la ciudad de Sanport en la década de 1920»
+c18m05| «Esto es el hospital. Ahora no es horario de visitas.»
+c18m06|«¡Ay, qué dolor! ¡Qué dolor!»
+c18m07|«He oído un rumor raro... Dicen que Nastasha es un hombre... ¿Será verdad?»
+c18m08|«Nastasha es encantadora. Ya estoy curado, pero me hago el enfermo para seguir ingresado...»
+c18m09|«Qué ajetreo... qué ajetreo...»
+c18m10|«Silencio en el hospital, por favor...»
+c18m11|«Soy Nastasha, la enfermera.»
+c18m12|«Soy Nastasha, la enfermera.»|«El «Meneíto del Amor» es la técnica curativa definitiva... Nace de la ternura de amarlo todo.»
+c18m13|«¡Es terrible! ¡A Corneore le ha disparado una banda rival y está gravemente herido!»
+c18m14|Nastasha «¡Qué horror!»
+c18m15|Nastasha «Corneore está grave, al borde de la muerte, y necesita muchísima sangre. Dejadme comprobar vuestros grupos sanguíneos.»
+c18m16|Nastasha «.........................|.........El único con el mismo grupo sanguíneo que Corneore... es Michi.»
+c18m17|Nastasha «¡Michi! Quiero que dones sangre para Corneore... Pero tendrás que donar tanta que podrías poner en peligro tu vida... ¿Aun así donarás?»⏎<04>
+c18m18|Nastasha «Gracias. Vamos corriendo al quirófano...»
+c18m19|Nastasha «Es una pena...»
+c18m20|Nastasha «La vida de Corneore está en peligro... ¡Oh, Dios mío...!»
+c18m21|Nastasha «Michi, ya le hemos hecho a Corneore las curas de urgencia, pero su vida sigue en peligro. Quizá arriesgues tu vida, pero ¿donarías sangre?»⏎<04>
+c18m22|«¡Mucho ánimo!»
+c18m23|«¡Aunque mueras, nadie olvidará esa sonrisa tan alegre!»
+c18m24|Nastasha «¡Enhorabuena, Michi! Estaba poniendo a prueba tu corazón.|¡Michi! Tienes un corazón muy bondadoso...|Tú podrás aprender el «Meneíto del Amor». Esta técnica puede resucitar hasta a los muertos. ¡Te enseñaré el «Meneíto del Amor»! Perdona por engañarte.»
+c18m25| ¡Michi ha aprendido la técnica secreta «Meneíto del Amor»!
+c18m26|Corneore «Por cierto, Nastasha... ¿Aún no aceptas mi amor...?»
+c18m27|Nastasha «¡Ni hablar, Corneore!»
+c18m28|«De ahora en adelante es la era de la ciencia. ¡La ciencia abrirá el mundo...!»
+c18m29|«Anda... ¿Así que las manzanas caen porque la Tierra tiene gravedad...?»
+c18m30|«La suma de dos lados de un triángulo es mayor que el otro lado...»
+c18m31|«¿Cuándo llegará la hora del almuerzo...?»
+c18m32|«¿Adónde se habrá ido el abuelo?»
+c18m33|«Mi abuelo siempre anda por ahí deambulando...»
+c18m34|«UruUru King, el héroe legendario, protege la Tierra.»
+c18m35|«El «Temporizador UruUru» de UruUru King es la mejor protección.»
+c18m36|«¡UruUru King lucha día y noche por la paz del universo y de la Tierra!»
+c18m37|«Hace tiempo, cuando mi abuelo visitó cierto país, vio que allí hacían fuego con piedras. Y lo curioso es que dicen que esa piedra enciende hasta el corazón.»
+c18m38|«A veces se oye una flauta misteriosa desde el castillo al este de la ciudad.»
+c18m39|«En el desierto del oeste hay tres rocas en fila. Todos las llaman las Rocas Trillizas.»
+c18m40|«Mi padre ha grabado en una «estela» una antigua tradición para que perdure.»
+c18m41|«La «estela» que tallé me ha quedado muy vistosa...»
+c18m42| «Esto es la aldea de Saien en la década de 1850»
+c18m43|«Soy el abuelo Pedorro. Mi orgullo es tirarme pedos que suenan como una flauta.»
+c18m44|«Sobre todo después de comer mis queridos «boniatos asados», ¡suenan de maravilla!|Bueno, ya me ha entrado hambre, ¿volveré a la aldea...?»
+c18m45|<12><14>«¡Uy, perdón, perdón...!»
+c18m46|<12><14>«¡Perdón! ¡Perdón!»
+c18m47|<12><14>«¡¿Eh?! Yo no he sido...»
+c18m48|«¡Yupi! ¡La Tierra! ¡La Tierra!»
+c18m49|«Qué tranquila es la Tierra...»
+c18m50|«¡Ah! ¡Nuestro héroe, el hombre más fuerte de UruUru, UruUru King!|Últimamente no sale de casa, ¿qué estará haciendo?»
+c18m51|«¡UruUru King es un héroe de la justicia! ¡Si hay malhechores en cualquier rincón del universo, llega volando y acaba con ellos!»
+c18m52|«UruUru Queen, la esposa de UruUru King, es una mujer bellísima... Al fin y al cabo, fue Miss UruUru...»
+c18m53|«Soy novelista del planeta UruUru.|Quiero escribir la historia de un héroe legendario que asombre a las generaciones futuras.»
+c18m54|«¡UruUru Queen es encantadora! Ojalá pudiera tener otra cita con ella...»
+c18m55|«Esta es la mansión de UruUru King. Solo pueden entrar los del planeta UruUru.»
+c18m56|«Vaya, sois del planeta UruUru. ¿Queréis ver a UruUru King?»⏎<04>
+c18m57|«UruUru King ha salido.»
+c18m58|«¡Pasad a la entrada, por favor!»
+c18m59|
+c18m60|«Para Lala... Te... qui... e... ro... ♥...»
+c18m61|«Yo... tam... bién... te... quie... ro... ♥...»
+c18m62|Memo «♥<47><52> !~▶※-<4F><41>♥: <53>,?»
+c18m63| «¡Je! ¡Conque esas tenemos! ¡Desaparece de mi vista!»

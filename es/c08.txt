@@ -1,0 +1,64 @@
+c08m00|Johnny «¡Maldita sea! Me he quedado aplastado como un sello... Me fastidia, pero no puedo seguir con vosotros. Me curaré un tiempo en el hospital de Saien.|¡Esforzaos también por mí! Cuando rescatéis al doctor, ¡venid a verme sin falta! ¡Hasta luego!»
+c08m01| <08> y los demás alzaron el «Anillo de Plasma»... ¡Ven, UruUruman!
+c08m02|UruUruman «¡Transformacióóón!»
+c08m03|«¡Oh! ¡UruUruman! Cuánto tiempo. Pero parece que ni UruUruman, el héroe legendario, puede con los años.»
+c08m04|«¡Se ha caído! ¡Se ha caído! ¡UruUruman se ha caído!»
+c08m05|UruUruman «Ugh... Te-terrícolas... Y-yo soy UruUruman... Durante mucho tiempo he luchado por la paz del universo... Pero, por desgracia, ya no tengo la fuerza de antes...|Mi hijo, UruUru Boy, debe de estar entrenando muy al oeste de las Rocas Trillizas... UruUru Boy podrá ayudaros...|¡Ah, sí! Os daré el coche legendario, el UruUru Móvil. Yo ya no lo necesito... Lo dejaré junto a las Rocas Trillizas, ¡usadlo como queráis! ¡Ahora id...!»
+c08m06|«Soy el demonio que habita en esta Torre UruUru. ¡Solo lucho con los del clan UruUru!|¿Mmm? ¡El del clan UruUru que está ahí ya está grogui! ¡Así no hay pelea! ¡Vuelve más tarde!»
+c08m07|«Soy el demonio que habita en esta Torre UruUru. ¡Solo lucho con los del clan UruUru!|¡Je, je! Enviarme a un mocoso así... ¡Qué bajo ha caído el clan UruUru! ¡Mocoso, da un paso al frente! ¿Tienes valor para luchar conmigo tú solo?»⏎<04>
+c08m08|Demonio «¡Cobarde...! ¡Lárgate ahora mismo!»
+c08m09|<10:05>UruUru Boy «¡Amigos! ¡No intervengáis! Esta es la prueba que me han encomendado... ¡Demonio! ¡Lucharé! Por el honor del clan UruUru...»
+c08m10|Demonio «Je, je... ¡Mocoso! ¡No te pongas a llorar!»
+c08m11|UruUruman «¡Agh...! ¡E-espléndido! ¡UruUru Boy...!»
+c08m12|UruUruman «¡Ve, UruUru Boy! ¡Y lucha! Junto a <07>... ¡Por la paz de la Tierra... y del universo! ¡Agh! ¡Aaagh...!»
+c08m13|<10:05><05>UruUru Boy «¡P-papá...! ¡Tú, el héroe legendario temido por los villanos del universo! Papá, eres mi orgullo. ¡Papá! ¡Descansa en paz...!|¡Lucharé sin deshonrar tu nombre! Y traeré la paz eterna al universo... Vamos, <07>. ¡En marcha!»<06>
+c08m14|Demonio «¡Ja, ja, ja! ¡Un mocoso no está a mi altura!»
+c08m15|UruUru Boy «¡Bien! ¡Venid los tres a la vez! ¡No os cortéis por ser amigos!»
+c08m16|UruUru Boy «¡Ay! ¡Ay, ay! ¡Maldición! ¡Todavía no! ¡Otra vez!»
+c08m17|«¡Es imposible, UruUru Boy! Tienes mucho coraje, pero contra tres...»
+c08m18|«¡Dejemos el entrenamiento por hoy!»
+c08m19|«¡Pues hasta mañana!»
+c08m20|«¿Eh? Yo soy UruUru Boy... ¿Y vosotros...?|Ya veo... Así que habéis visto a mi padre. Entendido. ¡Yo también soy hijo de UruUruman, el héroe legendario! Aún soy un novato, pero nadie odia el mal más que yo. ¡Luchemos juntos!|Pero todavía no domino el Rayo Shupapa, la técnica secreta del clan UruUru. Solo se domina tras superar muchas pruebas.»
+c08m21|UruUru Boy «¡Anda, una carta de mi padre!»
+c08m22|«¡UruUru Boy! Para enseñarte el Rayo Shupapa, te pondré una última prueba. ¡Acaba con el demonio que habita en la Torre UruUru!|Cuando lo derrotes, serás un héroe hecho y derecho.»
+c08m23|UruUru Boy «Parece que esta es la última prueba que me han encomendado. ¡Vamos!»
+c08m24| ¡UruUru Boy se une al grupo!
+c08m25|<10:02><08> «¡Te animo! ¡Ánimo! ♥»
+c08m26|<10:04>Masa «¡Toma ya! ¡Ve con todo!»
+c08m27|<10:05>UruUru Boy «Tened cuidado, no os confiéis...»
+c08m28|Rad el Ogro «¡Bah! ¡Este mocoso...! ¡Te faltan diez años para vencerme!»
+c08m29|«Soy el hada de las flores... Ven, te daré el beso de las flores...»
+c08m30|«Muac...»
+c08m31|«¿Qué? ¿Solo hay mujeres...? ¡No me interesan las mujeres!»
+c08m32|«¿Eh? ¿No te gusta el beso de las flores? Seguro que sí, ¿verdad?»
+c08m33|«¡Grrr! ¡¿Rechazas mi beso?! ¡Soy el Hombre Flor! ¡Pero no de las flores... sino de la flor de los mocos! ¡Te mataré!»
+c08m34|Hombre Flor «¡Ugggh...! La vida de una flor es breve... ¡Cof!»
+c08m35|«Así que este jardín de flores era una ilusión... Soy yo, la dueña de la posada «Furyukaku». ¡Vaya! Parece que alguno está herido por el combate...|Os traigo una medicina muy buena que me dio un viajero hace tiempo, la «Bola Vigor». ¡Usadla, por favor!»
+c08m36|<10:04>Masa «Uf... Ya hemos acabado con el monstruo del jardín de flores.|Por cierto, lo siento por vosotros, pero quiero entrenar en el «Furyukaku» y aprender a usar como sea el legendario cuchillo «Masamune»...»
+c08m37|«Ven... ven...»
+c08m38|«Ven... Acércate más... Te daré un beso...»
+c08m39|«¡Ah, señora, hay clientes!»
+c08m40|«Soy la dueña de este «Furyukaku». Tengo algo que contarles, así que les ruego que se alojen aquí.»⏎<04>
+c08m41|Dueña «¿Han descansado bien?|Me han dicho que entre ustedes hay un tal Masa que aspira a ser el mejor cocinero del mundo...»
+c08m42|<10:04>Masa «¡Sí! Yo soy Masa...»
+c08m43|Dueña «Así que es usted... Hay algo que me gustaría que viera. Por aquí, por favor...»
+c08m44|Dueña «Este es un cuchillo de gran tradición que nuestra posada guarda desde hace generaciones...»
+c08m45|<10:04>Masa «¡Oh! ¡¿E-este no es el «Masamune», el cuchillo fantasma?! ¡S-sí que lo es...! ¡El legendario «Masamune» que todo cocinero que busca la perfección sueña con empuñar alguna vez!»
+c08m46|<10:04>Masa «¡Uy! No hay manera de tocarlo. Parece que aún me falta entrenamiento.|Si pudiera, me gustaría trabajar en el «Furyukaku» y formarme como cocinero... pero ahora todavía no... ¡Señora! Cuando llegue el día, cuento con usted.»
+c08m47|Dueña «Si Masa quisiera trabajar aquí, sería un honor... Entonces seré yo quien se lo pida. Mientras tanto, dense un buen baño.»
+c08m48|«¡Kyaaa! ¡Guarro! ¡Hay un hombre! ¡Esto es el baño de mujeres!»
+c08m49|«¡Uaaah! ¡Un hombre! ¡Los hombres no! ¡Ni hablar!»
+c08m50|<10:06>«¡¿Y tú quién eres?! ¡¿Una espía de la reina Ramone?! ¡Michi, la jefa de la banda, no te lo va a perdonar!»
+c08m51|<10:06>Michi «Je... ¡No lo haces mal! Parece que no eres mala gente. ¿Me escuchas?|Yo... no, yo soy un hombre de verdad que vino del puerto de Sanport a mandar en esta zona. Pero por una tontería me mojé con el agua de la cascada y me convirtió en mujer...|Y aun así... por primera vez en mi vida... me he enamorado...|Es una chica preciosa llamada Lala, de la mansión de la colina... Pero siendo mujer me da vergüenza hasta hablarle.»
+c08m52|<10:06>Michi «¡Dale esta carta a Lala! Es mi carta de amor...|¿Me harías el favor?»⏎<04>
+c08m53|Michi «¿Eh? ¡Llevas el inventario lleno! ¡Haz sitio y vuelve!»
+c08m54| <07> y los demás recibieron la «Carta de Michi».
+c08m55|Michi «¡Esperaré la respuesta aquí!»
+c08m56|<10:06>Michi «¡¿Qué?! ¿La respuesta de Lala?|¡Toma ya! ¡Lala también me quería!|¡Bien! ¡Ahora solo queda vencer a la reina Ramone y volver a ser hombre!|Tú también quieres acabar con Ramone, ¿no? ¡Luchemos juntos! Conozco la puerta secreta del castillo de Ramone. ¡Te espero detrás del castillo! ¡Voy por delante!»
+c08m57|<10:06>Michi «Has tardado. Venga, sígueme. Esta pared es una puerta secreta.»
+c08m58|«¡Intrusos! ¡Intrusos!»
+c08m59|«¡También hay hombres! ¡Capturadlos vivos!»
+c08m60|<10:06>Michi «¡Mierda! ¡Nos han pillado! ¡Dejádmelo a mí!|La habitación de Ramone está en el primer piso... ¡y las pozas están a la derecha del castillo! ¡Corred...!»
+c08m61|<10:06>Michi «¡¿Qué haces?! ¡Busca a Ramone ya!»
+c08m62|«¡Je! ¡Soy la reina Ramone! ¡Odio a los hombres! ¡No os dejaré con vida!»
+c08m63|Ramone «¡Agh... cof! E-en realidad a mí también me encantaban los hombres... P-pero hace 3 años... Hiroshi me dejó... después de todo lo que le di... ¡Agh... cof, cof!»

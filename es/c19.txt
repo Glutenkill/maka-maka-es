@@ -1,0 +1,64 @@
+c19m00| «¡Gracias! ¡Esperaré la respuesta aquí!»
+c19m01| «Ñam, ñam...» ¡<07> se siente renovado!
+c19m02| «Entrada del templo Gekkoji»
+c19m03|<07> «......»
+c19m04|<08> «¡Me enteré de que habían raptado a mi padre, el Dr. Pascal, y salí corriendo de la ciudad! ¡Sea como sea, salgamos de aquí!»
+c19m05|«¡Líder Makamaka!»
+c19m06|«Líder Makamaka, tal como ordenó, todo está preparado.|Pronto nuestro Imperio Makamaka conquistará el mundo...»
+c19m07|Soldados «¡El mundo será del Líder Makamaka!»
+c19m08|«¡Viva el Líder Makamaka!»
+c19m09|Soldados «¡Viva! ¡Viva!»
+c19m10|«¡Adelante, soldados de Makamaka!»
+c19m11|<05>Makamaka «Je, je, je......»<06>
+c19m12|<05>Makamaka «Ja, ja, ja, ja...⏎ ¡Ja, ja, ja, ja, ja, ja, ja, ja, ja, ja, jaaa!»<06>
+c19m13|  Vaya... ¡esto es! La hierba medicinal que dicen que cura las heridas del Fénix legendario.
+c19m14|  Hmm... Parece una nota con un mensaje cifrado. ¡Por desgracia, yo no sé leerla!
+c19m15|  Es una trompeta misteriosa que dicen que puede llamar al lejano planeta natal de UruUru.
+c19m16|  Antiguamente... era el objeto que se usaba para llamar al héroe legendario «UruUruman».
+c19m17|  Es un fruto misterioso: si comes uno, ninguna hipnosis te afectará.
+c19m18|  Vaya... esto sí que es... una flauta espléndida... ¡Con ella seguro que se tocan melodías preciosas!
+c19m19|  ¡Es una simple carta!
+c19m20| Es un aparato especial que permite observar el mundo entero.
+c19m21| He oído por ahí que si se usa en cierto lugar, «emite la luz de la luna llena».
+c19m22| ¡Es lo que llaman un disco magnético! Si se lo das a alguien que sepa usar un ordenador, saldrán datos.
+c19m23| ¡Es la máscara para ir al baile de máscaras! Si la usas, aparecerás con la máscara puesta.
+c19m24| Es una llave para abrir alguna puerta. Prueba a usarla delante de una puerta.
+c19m25| Dicen que la puerta del santuario del Gran Dios Ajo no se abre sin rezar. ¡Este libro explica cómo rezar!
+c19m26| ¡Es la Mano Bofetón que dicen que permite volar por los aires!
+c19m27| ¡Es ese boniato asado tan rico que, al comerlo, te hace tirarte pedos!
+c19m28| ¡Mmm! Es un tofu frito normal y corriente que dicen que vuelve locos a los zorros.
+c19m29| ¡Es un pedernal misterioso que dicen que enciende el corazón!
+c19m30| Pastelitos de arroz rebozados en dulce de judía... ¡Perfectos como ofrenda!
+c19m31| Mmm... Al mirar el brillo de esta piedra me entra nostalgia y me siento sincero.
+c19m32| ¡Es un colgante hecho con una piedra preciosa llamada Giga!
+c19m33| ¡Mmm! Tiene escrito algo parecido a un conjuro para invocar algo.
+c19m34| Recupera los <47><4F> de una persona.
+c19m35| Es un pastelito de arroz misterioso que recupera los <53><4F> de una persona.
+c19m36| Es un remedio secreto chino de 3000 años que cura al instante cualquier estado y llena de energía.
+c19m37| ¡Cura el resfriado!
+c19m38| ¡Cura el veneno y el veneno mortal!
+c19m39| ¡Puaj! ¡Qué peste! ¡Con este olor no te toparás con enemigos débiles!
+c19m40| ¡Es una vasija misteriosa que te saca al instante de mazmorras y castillos!
+c19m41| Sirve para guardar conversaciones. Después de «Hablar», mientras se ve el mensaje, pulsa START y se guardará. Úsalo desde «Objetos» para leerlo.
+c19m42| ¡Sirve para jugar con un coche teledirigido!
+c19m43| ¡Recupera los <47><4F> de todo el grupo!
+c19m44| Te permite descansar como en una posada en cualquier lugar: recupera los <47><4F> y <53><4F> de todos.
+c19m45| ¡Es un práctico teléfono para llamar al depósito!
+c19m46| Es un melocotón. Está tan rico que recupera los <47><4F>.
+c19m47| Usarlo no hace nada. ¡Pero como el oro aguanta la inflación, se compra y se vende al mismo precio!
+c19m48| Mmm, ¡un huevo que no había visto nunca! Creo que mejor no usarlo mucho...
+c19m49|«Soy un glóbulo rojo. Si os movéis tanto no puedo digeriros, ¡así que estaos quietos! ♥»
+c19m50|   «¡El tesoro de un sabio está en el doble fondo!»
+c19m51|   <09> está grogui.
+c19m52| Es un fármaco peligroso que estimula los músculos un rato y acelera los movimientos...
+c19m53| ¡Es un rábano milagroso que recupera por completo los <53><4F> de una persona!
+c19m54| ¡Uoh! ¡Q-qué brillo! ¡Yo también quiero uno...! En fin, ¡es una pepita de oro!
+c19m55| ¡Mmm! Es un rosario misterioso que, con solo llevarlo, sella la magia de los monstruos.
+c19m56|<10:08>Michael «Ha llegado mi hora de sentar la cabeza. Je, je... ¡Me he casado con una chica guapísima!»
+c19m57|Michael «Venga, Michi... ¡Cambiémonos rápido y preparemos la boda!»
+c19m58|Michi «Lo de que soy un hombre... ¡que Michael no se entere, ¿vale?!»
+c19m59|<10:07>Cynthia «¡Quiero muchísimo a mi nuevo cariñín! ♥♥»
+c19m60|<10:03>Johnny «¡Je! ........¡Qué vergüenza!»
+c19m61|<10:04>Masa «¡Está claro que es cosa del destino de las vidas anteriores!|¡Hoy hay que celebrarlo a lo grande! ¡A lo grande! ¡La comida de la fiesta es mi obra maestra! ¡Ya veréis!»
+c19m62|UruUru Boy «¡<08>, enhorabuena por la boda!»
+c19m63|<10:05>UruUru Boy «¡Me alegro mucho, <07>! ¡Yo también quiero casarme pronto!|¡Hasta luego!»

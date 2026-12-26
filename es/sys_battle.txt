@@ -1,0 +1,172 @@
+battle000|Pega Huir
+battle001|Atq. 
+battle002|Muta 
+battle003|Def. 
+battle004|Obj.
+battle005|Pro. 
+battle006|Shu. 
+battle007|  
+battle008|/2
+battle009|/3
+battle010|:
+battle011|K.O.
+battle012|Letal
+battle013| Ven
+battle014| Res
+battle015| Par
+battle016|Conf
+battle017| Desc
+battle018|Flojo
+battle019| recupera <47><4F> 
+battle020| recupera <47><4F> máx.
+battle021| recupera <53><4F> 
+battle022|!
+battle023| recupera <53><4F> máx.
+battle024|: 
+battle025|¡Se fue el veneno!
+battle026|¡Se fue el veneno!
+battle027|¡Se curó el resfriado!
+battle028|¡Se fue la parálisis!
+battle029|¡Se fue la confusión!
+battle030|¡Está alerta otra vez!
+battle031|¡Recupera las fuerzas!
+battle032| está sano
+battle033| ataque 
+battle034| defensa 
+battle035| velocidad 
+battle036|¡sube!
+battle037|Johnny protege a 
+battle038|!
+battle039| tiene barrera
+battle040| tiene fuerza
+battle041| es invencible
+battle042|: ¡ataque x2!
+battle043| ataques 
+battle044| revive!
+battle045|¡Huida del combate!
+battle046|¡Golpe demoledor!
+battle047|¡Absorbe <47><4F>!
+battle048|¡Chupa <53><4F>!
+battle049| ataque 
+battle050| defensa 
+battle051| velocidad 
+battle052|¡baja!
+battle053|¡Daño de fuego!
+battle054|¡Daño de frío!
+battle055|¡Daño eléctrico!
+battle056|¡Daño mental!
+battle057|Un aire extraño…
+battle058|Huyen enemigos débiles
+battle059| cambia sus <47><4F>!
+battle060| protege a todos!
+battle061|¡Loro espejo! ¡Rebota!
+battle062| no puede mutar!
+battle063| y cía. vuelan!
+battle064| baja 1 nivel!
+battle065| sube 1 nivel!
+battle066| tiene un Giga!
+battle067|¡No pasa nada!
+battle068| envenenado!
+battle069| envenenado!
+battle070| se resfría!
+battle071| paralizado!
+battle072| queda confuso!
+battle073| se descuida!
+battle074| se queda flojo!
+battle075|Veneno letal…
+battle076|Envenenado…
+battle077|Resfriado…
+battle078|¡Paralizado!
+battle079|¡Está confuso!
+battle080|¡Baja la guardia!
+battle081|Flojo, sin fuerzas…
+battle082|Se acabó la barrera
+battle083|Se acabó la fuerza
+battle084|Desapareció el muro
+battle085|Se acabó el dopaje
+battle086| cae!
+battle087| ya no lucha…
+battle088| no puede más…
+battle089|Johnny hecho trizas…
+battle090|Masa se ha quemado…
+battle091|UruUru Boy, estrella…
+battle092|Michi ya no se tiene…
+battle093|Cynthia ya no sirve…
+battle094|Michael no se levanta…
+battle095| aparece.
+battle096| ¡Victoria!
+battle097| y cía. caen…
+battle098| sube al nivel 
+battle099|!
+battle100|Ataque +
+battle101|Defensa +
+battle102|Velocidad +
+battle103|<47><4F> +
+battle104|  <53><4F> +
+battle105|
+battle106| ataca.
+battle107|¡Mutación!
+battle108|!
+battle109|¡La mutación falla!
+battle110| se protege
+battle111|!
+battle112|Johnny cubre a 
+battle113|
+battle114|UruUru Boy ataca…
+battle115|¡Rayo Shupapa!
+battle116|¡Falla! ¡Faltan <47><4F>!
+battle117| ataca.
+battle118| se protege
+battle119| huye!
+battle120|Mas el Líder se enfada
+battle121| ataca de carca!
+battle122|Me robaron el corazón~
+battle123|Aah~ mi amor se fue~
+battle124|Llamo y nadie cogee~
+battle125|Aah~ pibanonnon…
+battle126| protege al grupo
+battle127| está en guardia
+battle128| se clona!
+battle129| se divide!
+battle130|¡Fuera, vida anterior!
+battle131|¡Triángulo Bermudas!
+battle132|¡Heiji lanza monedas!
+battle133|¡Drenaje energético!
+battle134|¡Regalo de Energético!
+battle135| se autodestruye!
+battle136|¡Saltan larvas Giga!
+battle137|¡Jekyll pasa a Hyde!
+battle138|¡Hyde pasa a Jekyll!
+battle139|¡Jekyll cambia!
+battle140|¡Hyde cambia!
+battle141|¡Golpe crítico!
+battle142|: ¡Yupi! ♥ ¡Suerte!
+battle143|Johnny: Mala elección.
+battle144|Masa: ¡Chúpate esa!
+battle145|UruUru Boy: ¡Toma!
+battle146|Michi: ¡No perdono!
+battle147|Cynthia: ¡Hop!
+battle148|Michael: Mala suerte…
+battle149| lo esquiva!
+battle150|=
+battle151|=
+battle152|=
+battle153| y cía. ganan
+battle154| EXP 
+battle155| plata 
+battle156|!
+battle157|¡No tienes objetos!
+battle158|¡El enemigo lo impide!
+battle159| aprende 
+battle160|Makamaka «¡Uf!
+battle161|Ya me aburre
+battle162|pelear con vosotros...
+battle163|¡Acabemos de una vez!»
+battle164|Makamaka «¡Ja, ja, ja!
+battle165|Ahora voy en serio...
+battle166|Con este cuerpo ideal
+battle167|¡no sé contenerme!
+battle168|Ja, ja......
+battle169|¡Ja, ja, ja, ja!
+battle170|¡Ja, ja, ja, jaaa!»
+battle171|Makamaka «Ugh... fin»

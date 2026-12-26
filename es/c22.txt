@@ -1,0 +1,64 @@
+c22m00|<10:02><08> «Entiendo a Masa. Él aspira a ser el mejor cocinero del mundo. ¡Los sueños hay que cuidarlos!»
+c22m01|<10:05>UruUru Boy «¡No te preocupes por lo demás! Nosotros iremos al monte Atlas a descubrir el secreto del Dr. Makamaka.»
+c22m02|<07> «......»
+c22m03|<10:04>Masa «¡Gracias a todos! ¡Señora! Por favor, contráteme como cocinero. ¡Entrenaré, dominaré el «Masamune» y me convertiré en el mejor cocinero del mundo!»
+c22m04|Dueña «Masa, soy yo quien se lo pide. Trabaje aquí, se lo ruego.|Bueno, Masa, vamos.»
+c22m05|<10:04>Masa «¡Cuidaos mucho todos!»
+c22m06|Dueña «No diga eso, quédese a dormir, por favor.»⏎<04>
+c22m07|Dueña «Pase por aquí, por favor.»
+c22m08|<10:0C>Pascal «<07>... Te esforzaste tanto para rescatarme y no os puedo ayudar. Lo siento.»
+c22m09|Pitágoras «¡El único capaz de convertir a las personas en algo tan espantoso es el Dr. Makamaka, a quien llamaban el genio desdichado! Todos los sucesos extraños que ocurren últimamente son obra del Imperio Makamaka que él dirige...»
+c22m10|Democlaus «Al Dr. Makamaka lo llamaban un supergenio...|Pero no tuvo suerte y no pudo desarrollar su talento...|Ahora se hace llamar Líder Makamaka y trama adueñarse de este mundo...»
+c22m11|Arquímedes «Mmm... Pero yo conocí al Dr. Makamaka de joven. Era un chico sincero y bueno... Cambió... desde que se recluyó en el monte Atlas para investigar...»
+c22m12|Pitágoras «¿El monte Atlas? ¿Dónde está eso?»
+c22m13| ¡Ay, ay, ay! ¡¿Qué es esto?! ¡¿Estos son los padres de <07>?! ¡Qué forma más lamentable se les ha quedado!
+c22m14| ¡<07>! ¡Hay que hacer algo enseguida, es grave!»
+c22m15| ¿No has ido? Qué cobarde.»
+c22m16| ¡¿Estáis bien?! ¿No os encontráis raros?|Quizá seáis los guerreros elegidos.»
+c22m17|
+c22m18|
+c22m19|
+c22m20|
+c22m21|
+c22m22|
+c22m23|
+c22m24|
+c22m25|
+c22m26|
+c22m27|
+c22m28|
+c22m29|
+c22m30|
+c22m31|
+c22m32|
+c22m33|
+c22m34|
+c22m35|
+c22m36|
+c22m37|
+c22m38|
+c22m39|
+c22m40|
+c22m41|
+c22m42|
+c22m43|
+c22m44|
+c22m45|
+c22m46|
+c22m47|
+c22m48|
+c22m49|
+c22m50|
+c22m51|
+c22m52|
+c22m53|
+c22m54|
+c22m55|
+c22m56|
+c22m57|
+c22m58|
+c22m59|
+c22m60|
+c22m61|
+c22m62|
+c22m63|

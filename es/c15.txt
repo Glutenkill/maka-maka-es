@@ -1,0 +1,64 @@
+c15m00|«¿Eh? ¿Y esa carta? Vaya... Una carta del rey Garon...|Por fin los Shabashaba se han decidido a rendirse. ¡Bien, pasa!»
+c15m01|«¡Estabas encerrado en el calabozo y te has escapado...! ¡Muere!»
+c15m02|«¡Ja, ja, ja, ja! ¡Soy Dorya, rey de los Nyabanyaba!»
+c15m03| <07> entregó la «Carta de Garon» al rey Dorya...
+c15m04|Dorya «¡Je, je! Una carta del rey Garon...»
+c15m05| Carta de Garon:⏎ «Rey Dorya: dejemos de derramar sangre inútilmente. Si detienes la guerra, ofreceré mi vida. Espero tu respuesta.»
+c15m06|Dorya «Hmm, hmm... Típico de Garon. Bien, le daré mi respuesta... ¡Mi respuesta es esta!»
+c15m07|Voz del rey Dorya «¡Ja, ja, insensatos! ¡Lo que quiero no es la vida de Garon! ¡Quiero todo este mundo! ¡Ja, ja, ja, ja, ja!»
+c15m08|Dorya «¡Grrr! ¡Tú! ¡¿Cuándo has llegado?! ¡Pero de aquí no saldrás vivo! ¡Ven, dinosaurio! ¡Ataca!»
+c15m09|Dorya «¡M-maldición! ¡C-cómo os atrevéis con mi querido dinosaurio...! ¡E-en ese caso yo... en ese caso yo... ¡pies para qué os quiero!»
+c15m10|«Soy Saji, fiel vasallo del príncipe Charme.|Me colé en este castillo y por fin he averiguado dónde está el príncipe Charme. Está prisionero en el castillo. Si me ayudas, te sacaré de este calabozo...»
+c15m11|Saji «¿Me ayudarás?»⏎<04>
+c15m12|Saji «Ya veo... Qué pena. Volveré, así que piénsatelo bien.»
+c15m13|Saji «Gracias. He preparado un mecanismo en la segunda pared por la derecha del fondo del calabozo. Si examinas esa segunda pared, podrás salir.|Te esperaré en la salida. Hasta luego...»
+c15m14| ¡La pared se ha derrumbado!
+c15m15|Saji «¡Adelante!»
+c15m16|Saji «¡Oh! ¡Os estaba esperando!»|Nuestro príncipe Charme se enfrentó con valor a los ataques de los Nyabanyaba... Pero los Nyabanyaba, cobardes, tomaron como rehenes a los monjes del templo. El príncipe se entregó a cambio de la vida de los monjes.|Pero tras capturarlo, los Nyabanyaba mataron a todos los monjes... ¡Qué viles!|El príncipe Charme está encerrado en esta celda especial. Pero yo no puedo con el guardián de la celda especial... Por eso os lo pido a vosotros. Yo volaré la puerta de la celda especial.
+c15m17|«¡¿Y tú quién eres?! No te conozco... ¡¿Un espía de los Shabashaba?! ¡Pero tu vida acaba aquí!»
+c15m18|«¡Cof! ¡Cómo te atreves...! ¡Pero los Nyabanyaba son inmortales! ¡Nuestro rey Dorya os aniquilará...! ¡Cof! ¡Cof!»
+c15m19|«Gracias. Soy el príncipe Charme.|¿Y tú...? Siento un extraño fluir del tiempo... ¡No me pareces un desconocido! La gente dice que la princesa Remia es una mujer diabólica.|Pero la princesa Remia y yo hicimos un pacto profundo... Yo creo en ella. Luchemos juntos. ¡Seguidme! ¡A la batalla!»
+c15m20|Charme «El enemigo es duro... Separémonos en dos grupos.|Nosotros por la derecha. ¡Vosotros por la izquierda...!»
+c15m21|Dorya «¡¡¡Ah!!!»
+c15m22|Charme «¡Te encontré! ¡Alto!»
+c15m23|Charme «¡Este hombre no es el rey Dorya!»
+c15m24|«¡Je, je, je! ¡Exacto! ¡Soy Makamaka, el consejero!»
+c15m25|Makamaka «¡Quietos! ¡Si os movéis, la princesa Remia muere!»
+c15m26|Charme «¡Así que era eso...! ¡Todo era una conspiración del consejero Makamaka!»
+c15m27|Makamaka «¡Je, je, je, je! ¡Al rey Dorya lo maté hace mucho! ¡Si os movéis, también mataré a la princesa Remia! ¡Ja, ja, ja, ja! ¡No podéis hacer nada!»
+c15m28|Charme «¡Grrr...! ¡P-princesa Remia...!»
+c15m29|Remia «¡Príncipe Charme...! No os preocupéis por mí... Luchad con todas vuestras fuerzas...»
+c15m30|Charme «¡Remia! ¡¿Qué vas a hacer?!»
+c15m31|Remia «¡Charme...! Si yo no estoy, podrás luchar con todas tus fuerzas... Adiós, Charme...»
+c15m32|   ¡La princesa Remia se arrojó al vacío...!
+c15m33|Charme «¡Remiaaa!»
+c15m34|Charme «¡Grrr! ¡Imperdonable...! ¡Makamaka! ¡A ti no te lo perdonaré jamás...!»
+c15m35|Makamaka «¡Uaaaargh! ¡Agh...! ¡Aaagh...!|Pero soy un hombre rencoroso. Renaceré una y otra vez para maldeciros... ¡Ja, ja, ja, jaaa!»
+c15m36|Charme «¡Ugh...! Aunque haya vencido a Makamaka... Remia no volverá con vida...»
+c15m37|Charme «¡Y-yo también me reuniré con Remia...!»
+c15m38| «¡¡Charme!!»
+c15m39|Saji «Yo había preparado un mecanismo.»
+c15m40|Remia «Charme...»
+c15m41|«¡Soy UruUru Ichiro, el hijo mayor! ¡Mi papá, UruUru King, es el más fuerte del universo!»
+c15m42|«¡Soy UruUru Jiro, el segundo hijo! ¡Mamá es guapísima!»
+c15m43|«Soy UruUru Rider, el tercer hijo... ¿Por qué seré el único que no se parece a papá...?»
+c15m44|«Soy UruUru King. Ay, qué ajetreo... qué ajetreo...|La que está sentada ahí es mi esposa, UruUru Queen...»
+c15m45|UruUru Queen «¡Cariñooo! ¡¿Todavía no has acabado de limpiar la habitación?!»
+c15m46|UruUru King «¡S-sí! Ahora mismo...»
+c15m47|UruUru Queen «¡Y cuando acabes, a lavar la ropa y a hacer la compra! ¡¿Te enteras?!»
+c15m48|UruUru King «¡Sí! ¡E-entendido!»
+c15m49|UruUru Queen «Mira que es lento mi marido...»
+c15m50|UruUru King «Ay, ay... Me habéis visto...|¡UruUru Boy! Durante mucho tiempo he luchado por la paz del universo. Y he comprendido... que lo más temible del universo... ¡es mi esposa!|M-mi esposa da tanto miedo que cocinar, lavar, limpiar, comprar... ¡todo me toca a mí...! ¡UruUru Boy! No le cuentes a nadie lo que has visto hoy... Te lo ruego, prométeme que no dirás nada...»⏎<04>
+c15m51|UruUru King «¿De verdad prometes no decir nada? ¿De verdad?»⏎<04>
+c15m52|UruUru King «¿De verdad de la buena?»⏎<04>
+c15m53|UruUru King «¡De verdad que no dirás nada!»⏎<04>
+c15m54|UruUru King «¡Bien, pues a cambio de tu silencio te daré el «Temporizador UruUru»!»
+c15m55|UruUru King «¡No digas eso, prométemelo!»
+c15m56|«¿Qué tal ha ido?»
+c15m57|<10:05>UruUru Boy «N-no puedo decirlo...»
+c15m58|«¡Aaah! ¡Gente desconocida! ¿Venís del futuro? Eso no hay quien se lo crea.»
+c15m59|«Llegáis justo a tiempo. ¡Pronto empieza en el castillo el torneo de sumo femenino!»
+c15m60|«¡La favorita número uno del torneo de sumo femenino es la princesa de la isla, la princesa Chiyo! ¡El trasero respingón de la princesa Chiyo me vuelve loco!»
+c15m61|«El hombre, simpatía... la mujer, fuerza bruta...»
+c15m62|«La princesa Chiyo, que ganó el último torneo de sumo, se puso el «Mawashi de Oro» y dio pisotones bajo esta palmera... Retumbaba tanto que cayeron un montón de cocos...»
+c15m63|«Al ganador le entregan el «Mawashi de Oro»... ¡El Mawashi de Oro es la prueba de ser la luchadora de sumo más fuerte!»

@@ -1,0 +1,64 @@
+c06m00|«¡Dicen que en el gran salón se celebrará el «Baile de Máscaras» de la princesa Christine!»
+c06m01|«Yo también quiero ir al baile de máscaras aunque sea una vez...|Pero si la princesa Christine no te invita, no puedes ir...»
+c06m02|«La princesa Christine es bondadosa y piensa en todos.»
+c06m03|«¡En esta ciudad uno se pasa el día de fiesta!»
+c06m04|«¡Hip! El carnaval es genial... ¡Hip!»
+c06m05|«¡El plato fuerte de este carnaval es el «Baile de Máscaras»! ¡Al fin y al cabo, va a ir la mismísima princesa Christine!»
+c06m06|«¡Ay, patrullar no es nada fácil!»
+c06m07|«¡El carnaval es genial!»
+c06m08|«¿Qué será de nosotros a partir de ahora...?»
+c06m09|Johnny «¡Ve a ver a Cynthia cuanto antes!»
+c06m10|«Dicen que la princesa Christine vendrá al baile de hoy...»
+c06m11|«Con la máscara puesta no hay quien sepa quién es quién.»
+c06m12|«Ay, ay... Antes me caí por esas escaleras y perdí mi «Juego de Máscara»... Pero me duele la pierna y no puedo bailar, así que ya no la quiero... ¡Si la quieres, búscala!»
+c06m13|«¡Todos los invitados al baile de máscaras tienen que llevar un «Juego de Máscara»!»
+c06m14|«¡No, no! ¡Usted no está invitado al baile de hoy!»
+c06m15|
+c06m16|<07> «¡Mamá! ¿Qué hay de cena?»
+c06m17|Mamá «<05>Hoy...<06> ¡Filete de cerdo a la milanesa con salsa de trufa y pastel de rábano!»
+c06m18|Papá «¡Menudo festín! ¡Qué bien cocinas, mamá! ¡Ja, ja, ja, ja!»
+c06m19|Mamá «¡Jo, jo, jo, jo!»
+c06m20|Pájaro mina «¡<07>! ¡Carta de amor de tu novia <08>! ¡Carta de amor!»
+c06m21|«¿Qué tal estás, <07>? Hoy el cielo está despejado y hace un día estupendo. Tengo muchas ganas de nuestra cita del domingo.|          Con cariño,⏎          <08> ♥»
+c06m22|Pájaro mina «¡Socorro! ¡Socorro!»
+c06m23|Grito de mamá «¡Aaaaaaah!»
+c06m24|Grito de papá «¡Uaaaargh!»
+c06m25|Pájaro mina «¡¿Qué pasa?! ¡¿Qué ha ocurrido?!»
+c06m26|«Parece que ha caído un rayo enorme. ¿Estáis bien?»
+c06m27|Pájaro mina «¡<07>! ¡Haz algo!»
+c06m28|<10:0C>Pascal «¡Bueno, señores! ¡Yo, Pascal, me voy al congreso mundial de científicos!»
+c06m29|«¿Ejem? ¿Tiene usted billete?»|¡Ni lo sueñes! ¡Sin billete no se entra!
+c06m30|<10:03>«¡Hola! Me llamo Johnny el Errante y vago por el mundo. He estado en un montón de sitios. ¡Colarme en un avión gratis está chupado!|¡Si no me crees, métete en la caja de al lado!»
+c06m31|<10:03>Johnny «¿Ves? Colarse gratis es facilísimo.»
+c06m32|<10:0C>Pascal «¡Oh! ¡<07>! ¡S-socorro!»
+c06m33|Capitán «¡Ja, ja, ja! ¡Somos del Imperio Makamaka!»|¡Este avión era una trampa para raptar al Dr. Pascal!|¡El Dr. Pascal queda en manos del Imperio Makamaka!
+c06m34|<10:03>Johnny «Eh, ¿ya despiertas? ¡Te he curado con la «Bola Vigor», remedio secreto chino de 3000 años!»
+c06m35|Capitán «¡Ja, ja! ¡No aprendes, eh!»
+c06m36|Capitán «¡Je, je! ¡No lo haces mal! ¡Pues ahora lucharás contra mí!»
+c06m37|<10:0C>Pascal «¡Oh, <07>! ¡Bien hecho!»
+c06m38|<10:0C>Pascal «¡Uaaah! ¡¿Q-qué es esto?!»
+c06m39|<10:0C>Pascal «¡<07>...!»
+c06m40|<10:03>Johnny «Uf. Por fin he podido bajar. ¡Anda! ¡Si es <07>! ¡Soy yo, Johnny el Errante! ¡Tú también te salvaste! ¡Qué bien!|¿Qué? ¿Que eres el nuevo novio? ¡Qué divertido! Je, je... Será cosa del destino. ¡Yo también te acompaño!»
+c06m41|«Hombre del cielo... ¿Despertar?»
+c06m42|<07> «......»
+c06m43|«¡Tú caer del cielo! Rey llamarte. ¡Seguir a mí!»
+c06m44|Rey «¡Oh! ¡Bienvenido, hombre del cielo!|En esta isla hay una antigua leyenda...|Un día caerá del cielo el «guerrero de la leyenda». Ese hombre se unirá a la princesa de la isla. La isla y el hombre serán felices...»
+c06m45|Rey «Mi hija, la princesa Cynthia, es la más bella de la isla... Y además es recatada y de buen corazón. ¿Te casarías con Cynthia?»⏎<04>
+c06m46|Rey «¡¿Qué?! ¿Que no quieres a mi hija? ¡Imperdonable! Anda, ¿por qué no te lo vuelves a pensar?»
+c06m47|Rey «¡Pues celebremos la boda ahora mismo!»
+c06m48|«¡Felicidades, Cynthia! ¡Felicidades, hombre del cielo!»
+c06m49|Rey «Con esto la isla prosperará. Ahora id a vuestra habitación y disfrutad de un dulce rato a solas.»
+c06m50|«¿Eh? ¿Qué es esta caja? Hay cosas importantes del almacén aquí fuera.»
+c06m51|«Si el rey se entera, se pondrá pesado. Mejor la guardo ahora.»
+c06m52|«¡Uaaah! ¡Cof, cof, cof...!»
+c06m53|Johnny «Je, je... ¿Qué te parece? ¡Les he dormido un rato con una bomba de somnífero! ¡Vamos, es nuestra oportunidad!»
+c06m54|Sera «¿Eh? ¿Queréis volar a lomos del Fénix...?|Lo siento, pero... el Fénix tiene un ala herida y no puede volar... Si tuviéramos la «Relika», una hierba medicinal de esta isla, podríamos curarle...»
+c06m55|Fénix «¿Y-y eso dónde está, tú?»
+c06m56|<10:09>Sera «El rey ha escondido la «Relika». Teme que, si el Fénix se recupera, la gente de la isla se vaya al mundo exterior.|Seguro que está en el almacén del primer piso del castillo... ¡Pero está muy vigilado y es imposible entrar!»
+c06m57|<10:03>Johnny «¡Bien, pues dejádmelo a mí! Iré por delante a prepararlo todo. ¡Esperadme delante del almacén del primer piso del castillo!»
+c06m58|<10:09>Sera «¡Contamos contigo! ¡Con la «Relika» el Fénix se pondrá bien! ♥»
+c06m59|<10:09>Sera «¡Vamos, usa la «Relika» con el Fénix!»
+c06m60|Fénix «¡¿?! ¡¿?! ¡¿?! ¡¿Pero qué me habéis hecho en el cuerpo, chiquillos?!»
+c06m61|<10:09>Sera «¡Lo sien-to! Me he equivocado de hierba...»
+c06m62|Fénix «.........................|...|Bueno, lo hecho, hecho está. Si queréis salir de esta isla, ¡subíos a mi lomo!»
+c06m63|

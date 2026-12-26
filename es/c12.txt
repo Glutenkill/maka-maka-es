@@ -1,0 +1,64 @@
+c12m00|Nebaba «¡Cof! ¡Cof! ¡Pero el vínculo de las vidas anteriores no se puede cambiar! ¡Sufre, <07>! ¡Tú y <08> sois enemigos eternos...! ¡Cof, cof...!»
+c12m01| «Al oeste de la aldea de Kansas, en la pradera, entre los pinos... se alza el «Santuario de la Reencarnación»... Ese santuario conduce a la época de las vidas anteriores...»
+c12m02|<08> «¡¿E-esto es...?!»
+c12m03|«A través del fluir del tiempo... me llega el corazón de mi vida anterior, la princesa Remia...! ¡La princesa Remia odiaba el mal... y deseaba la paz...! Yo... ¡yo...!|El Imperio Makamaka me había engañado... ¡Perdóname, <07>! ¡Perdonadme todos!»
+c12m04|<10:08>Michael «¡Oh! ¡<08> ha vuelto a ser ella misma!»
+c12m05|<10:06>Michi «¡Me alegro, <08>! ¡Olvídate de todo lo que ha pasado!»
+c12m06|<10:07>Cynthia «¡<08>! ¡Luchemos juntas otra vez! ¡Pero a mi cariñín no te lo doy!»
+c12m07|<10:02><08> «Gracias por perdonarme. ¡Ah, sí...! ¡Hay que sacar a Johnny y a los demás del calabozo!»
+c12m08|«¡Uf! ¡Por fin libres!»
+c12m09|<10:02><08> «Lo siento mucho, amigos...»
+c12m10|<10:03>Johnny «¡Lo sé! Siempre confié en ti. ¡Sabía que algún día volverías a ser la <08> de siempre!»
+c12m11|<10:05>UruUru Boy «¡El culpable es el Dr. Makamaka! ¡Hay que derrotar al Dr. Makamaka!»
+c12m12|<10:04>Masa «La verdad es que todavía no domino el «Masamune»... ¡Pero no es momento de quejarse!»
+c12m13|Michi «¡Bueno, todos a bordo del Saizo!»
+c12m14|    ¡El grupo está al completo!
+c12m15|«¡Vamos, crucemos el Valle Demoníaco y acabemos con Makamaka!»
+c12m16| <07> se armó de valor y se negó...
+c12m17| <07> le dio la medicina. ¡La Vieja Bofetones recuperó las fuerzas!
+c12m18|Rad el Ogro «¡Ugh...! ¡Duele! ¡Duele! ¡Mamá, socorro!»
+c12m19|«¡Enhorabuena! ¡Eres el campeón del mundo! ¡Te entregamos el premio, la «Flauta de Oro»!»
+c12m20|«Vaya, parece que llevas el inventario lleno. Dejaremos la «Flauta de Oro» en el depósito. ¡Recógela allí más tarde!»
+c12m21|«¡Ja, ja, ja, ja! ¡Soy la Vieja Bofetones! ¿Vosotros también queréis subir al barco?|¡Pues tomad este bofetón!»
+c12m22|Vieja Bofetones «¡Ja, ja, ja, ja! ¡Adiós!»
+c12m23|Voz de la Vieja Bofetones «¡Ja, ja, ja, ja! ¡Tú también tienes la cara hinchada! ¡Así no podrás pasar por el muelle! ¡Ja, ja, ja!»
+c12m24|Vieja Bofetones «¡Ja, ja, ja, ja! ¡Chúpate esa! ¡No cruzarás el mar! ¡Serás pasto de las gaviotas del puerto!»
+c12m25|Vieja Bofetones «¡Agh...! ¡E-espera un momento! ¡Me he portado mal...! ¡P-perdóname! ¡N-no haré más maldades! ¡Dedicaré el resto de mi vida a los demás! ¡Agh...!|¡D-dame una medicina...! Si me la das, te enseñaré un método secreto para cruzar al continente del oeste... ¡D-dame una medicina...!»
+c12m26| ¿Le das la medicina?⏎<04>
+c12m27|Donburi «¡Buaaah! ¡Soy Donburi! ¡He oído una melodía preciosa y me he despertado!|¿Eeeh? ¿El «Agua Bendita de Ran»? A ver... a ver... ¡Ah, claro! ¡Es el agua que tengo encima de la cabeza! Si queréis Agua Bendita de Ran, os doy toda la que queráis. ¡Allá va!»
+c12m28|Vieja Bofetones «¡Por favor! ¡Dame una medicina! Te enseñaré un método secreto para cruzar al continente del oeste, ¡así que d-dame una medicina...!»
+c12m29|Vieja Bofetones «¡Ja, ja, ja! ¡Pardillo! ¿De verdad creías que me había rendido? ¡La Vieja Bofetones es inmortal! ¡Quedaos dando vueltas por el puerto para siempre!»
+c12m30|Vieja Bofetones «¡Ja, ja, ja, ja, ja!»
+c12m31|«¿Quién eres tú? ¿Querías algo?»
+c12m32|«¡Hablar a alguien mientras baila es de mala educación!»
+c12m33|«¡Cha-cha-chá...! ¡Cha-cha-chá...!»
+c12m34|«¡Bailar es divertido!»
+c12m35|«¡Ay! ¡Otra vez me han pisado...!»
+c12m36|«Qué difícil es bailar...»
+c12m37|«¿Aún no ha llegado la princesa Christine?»
+c12m38|«Mi chica tarda mucho...»
+c12m39|«¡Hombre, cuánto tiempo! ¡Soy yo, Johnny el Errante! ¿Me has reconocido enseguida?<10:03> Ya estoy recuperado del todo. Oí que había carnaval y me pasé por esta ciudad. Si el destino quiere, ¡viajemos juntos otra vez!»
+c12m40|«Qué mujer, mira que romper esta pared... ¡Después de armar la gorda, se ha vuelto al hotel!»
+c12m41|«......»
+c12m42|«Esto es la cárcel... ¡Hip...!»
+c12m43|«¡Yo también quiero salir pronto de aquí y jugar en Game Fantasia!»
+c12m44|«Pues verá, en un arrebato robé unas cosillas... Ahora estoy arrepentido.»
+c12m45|«¡La tragaperras es la segunda máquina!»
+c12m46|«Este es un cañón que se usó en una guerra antiquísima.|Como ha habido paz durante mucho tiempo, últimamente no se usa...»
+c12m47|«¡Oh! ¡Gracias! ¡Me voy ahora mismo a Game Fantasia!»
+c12m48|«Gracias, jefe. Me reformaré y llevaré una vida honrada.»
+c12m49|«¡Esta vez sí que reviento la tragaperras!»
+c12m50|
+c12m51|«A esa isla no se puede ir en barco... Hace falta un avión o un cohete...»
+c12m52|«¡Oh! ¡Os estábamos esperando! ¡Deprisa...! ¡Deprisa...!»
+c12m53|«¡Vamos, seguid adelante y echad el «Mineral Giga» en el reactor!»
+c12m54|«¡Ugh...! ¡El Imperio Makamaka...!»
+c12m55|«¡¿P-por qué...?! ¿Por qué atacan nuestra isla, donde vivimos en paz...?»
+c12m56|«¡El Imperio Makamaka ha entrado en el castillo...! ¡El rey está en peligro...!»
+c12m57|     «Castillo Nangoku de la gran isla»
+c12m58|Rey «¡Oh! Mi querido yerno... no, ¡<07>, «guerrero de la leyenda»! ¿No habrá manera de salvar a esos pobres hombres pulga...? ¡Mmm...!»
+c12m59|«¡Buaaa! ¡Qué miedo! ¡Qué miedo!»
+c12m60|«¡Aaah! ¡La ciudad está llena de hombres pulga! ¿Qué será de nosotros...?»
+c12m61|«Como estaba dentro de un edificio, me libré del rayo...»
+c12m62|«T-tuvimos suerte. Estábamos en casa por casualidad y nos salvamos... Todos los que iban por la calle se convirtieron en hombres pulga...»
+c12m63|«¿Estará bien el señor Michael, el capo de la ciudad...?»

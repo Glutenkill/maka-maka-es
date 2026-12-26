@@ -1,0 +1,64 @@
+c20m00|<10:0C>Pascal «¡¿Qué hacéis?! ¡¿Todavía estáis aquí saludando?! ¡Venga, todos os esperan...! ¡Subid ya! ¡Empieza la boda!»
+c20m01|<10:0C>Pascal «¡Hmm! Por fin están todos los protagonistas...»
+c20m02|Pascal «¡Bien, señoras y señores! ¡Celebremos a lo grande la boda de los héroes que nos salvaron!»
+c20m03|«¡Felicidades, Johnny! ¡Y Cynthia!»
+c20m04|«¡Felicidades, Michael! ¡Y Michi!»
+c20m05|«¡Felicidades, <07>! ¡Y <08>!»
+c20m06|<08> <05>«Esta paz que recuperamos uniendo el valor y la fuerza de todos... Ojalá dure para siempre...»<06>
+c20m07|<05> Han pasado muchas cosas...<06>
+c20m08|<08> <05>«¡Soy feliz! ♥♥»<06>
+c20m09|«¡Has conseguido la Piedra Lunar!»
+c20m10|«¡<09> ha encontrado la Piedra Lunar!»
+c20m11|«No caben más cosas, así que lo has devuelto a su sitio.»
+c20m12|«¡<09> ha encontrado la llave del sótano!»
+c20m13|«¡Has conseguido la llave del sótano!»
+c20m14|«Este es el castillo de la princesa Christine. ¡No puedo dejar pasar a quien no tenga nada que hacer aquí!»
+c20m15|General Enmascarado «¡Je, je! ¡No aprendes, <07>, guerrero de la leyenda! Pero... ¡por más que vuelvas, será lo mismo! ¡Muere, <07>!»
+c20m16|Milano «¡Ah! ¡El «tofu frito» está buenísimo! ¡Es el manjar definitivo! ¿No opináis lo mismo?»⏎<04>
+c20m17|Milano «¡Qué alegría! ¿Vosotros también lo creéis? ¡Bien! ¡Pues os regalo uno! ¡Saboreadlo bien!»
+c20m18|Milano «¡Bah! ¡Ojalá os deis con la esquina de un tofu en la cabeza y os muráis!»
+c20m19|Milano «¡A mi marido le encanta el «tofu frito»! Siempre lo roba de algún sitio...»
+c20m20| <07> intentó darle una, pero se dio cuenta de que no tenía ninguna «medicina».
+c20m21|Michael «¡¿Qué estáis haciendo?! ¡Traed el barco de una vez!»
+c20m22|1 «¡El bien y el mal solo son la relación entre el que gana y el que pierde una lucha!»⏎<04>
+c20m23|2 «¡El conocimiento trae la ruina a la gente!»⏎<04>
+c20m24|3 «¡La paz es decadencia!»⏎<04>
+c20m25|4 «¡El ser vivo que no puede vivir en plena naturaleza es el ser humano!»⏎<04>
+c20m26|5 «¿Crees que existe de verdad el amor eterno?»⏎<04>
+c20m27|Última pregunta «Ciempiés y milpiés: ¡el que tiene más patas es el ciempiés!»⏎<04>
+c20m28|«¡Oinc! ¡Oinc! ¡Somos libres!»
+c20m29|«¡<09> y los demás han usado la «Piedra de Luz»!»
+c20m30|«¡Sí! Aquí el depósito. Como no podéis llevarlo, lo guardaremos nosotros.»
+c20m31|«¿Eh? <09> no puede combatir. Elija a otra persona.»
+c20m32|«¡<09> y los demás han conseguido por fin el célebre «Masamune»!»
+c20m33|«No ocurre nada...»
+c20m34|«¿Eh? Parece que no se encuentra bien. Vuelva cuando esté mejor.»
+c20m35|
+c20m36|
+c20m37|
+c20m38|
+c20m39|
+c20m40|
+c20m41|
+c20m42|
+c20m43|
+c20m44|
+c20m45|
+c20m46|
+c20m47|
+c20m48|
+c20m49|
+c20m50|
+c20m51|
+c20m52|
+c20m53|
+c20m54|
+c20m55|
+c20m56|
+c20m57|
+c20m58|
+c20m59|
+c20m60|
+c20m61|
+c20m62|
+c20m63|

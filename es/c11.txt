@@ -1,0 +1,64 @@
+c11m00|Voz de Pascal «¡Es terrible! ¡El Rayo Mijicyber se ha desbordado por todo el mundo...! ¡Volved a Saien como sea!»
+c11m01|Imperio Makamaka «¡¿Eh?!»
+c11m02|«¡Ja, ja, ja, ja! ¡Llegas tarde, <07>!|Como el rey no confiesa dónde está el «Mineral Giga», nos tenía hartos. ¡Te enviaré antes a ti al infierno!»
+c11m03|«¡M-maldición! Perder contra un mocoso así... ¡Agh! ¡Agh...!»
+c11m04|Rey «¡Gracias, mi querido yerno! Hmm... Ya veo... El «Mineral Giga»... Parece que el Imperio Makamaka también lo buscaba. Pero el Giga de esta isla se agotó hace muchísimo y no queda nada ni en el almacén del castillo...|Mmm... ¡Espera! ¡Debía de quedar un último Giga en algún sitio...! ¡Eso es! ¡El colgante de Cynthia! ¡El «Colgante Giga» que Cynthia lleva siempre encima! ¡Ese es el último Mineral Giga...!»
+c11m05|«¡Por fin está listo el motor nuevo!»
+c11m06|Michael «¡<07>! Perdona, ¡pero te tomo prestada un momento a la Vieja Bofetones!»
+c11m07|Michael «¡Eh, jefe! ¡Monta el motor de repuesto!»
+c11m08|Encargado «¡Sí, señor!»
+c11m09|Vieja Bofetones «¡Aaah! ¡P-piedad! ¡Ya me he reformado! ¡Nunca más seré esbirra del Imperio Makamaka!»
+c11m10|Michael «¡Entonces, primero devuélveme la cara a la normalidad con tus «bofetones»!»
+c11m11|Vieja Bofetones «¡Eso está hecho! ¡Toma! ¡Toma!»
+c11m12|<10:08>Michael «Uf... ¡Por fin vuelvo a sentirme vivo!»
+c11m13|Vieja Bofetones «Para expiar mis pecados, os daré mi «Mano Bofetón».|Esta mano es desmontable. Con ella podréis volar por los aires. ¡Tomad!»
+c11m14| Michael recibió la «Mano Bofetón».
+c11m15|<10:08>Michael «¡<07>! ¡No perdono a los del Imperio Makamaka! ¡Quiero darles una paliza con mis propias manos! ¡Llévame contigo!»
+c11m16|     ¡Michael se une al grupo!
+c11m17|Michael «¡Vamos, crucemos el monte del noreste con la «Mano Bofetón»!»
+c11m18|Vieja Bofetones «Pues adiós a todos.»
+c11m19|«¡Señor Michael! ¡Tenga mucho cuidado!»
+c11m20|«¡Señor Michael! ¡No haga locuras!»
+c11m21|<10:0C>Pascal «¡Oh, <07>! Ha ocurrido algo terrible...|Si hubiéramos resuelto antes la ecuación del Dr. Yan, esto no habría pasado... ¿Eh? ¿Y <08>? Ya veo... Qué hija más difícil. Pero ahora no es momento de hablar de eso.»
+c11m22|Pascal «¡Dr. Democlaus! ¿Está listo aquel aparato?»
+c11m23|Pascal «¿Y bien? ¿Está listo?»
+c11m24|Democlaus «¡Dr. Pascal! ¡Por fin está terminado!|¡Este nuevo invento, el «Monitor Mundial», permite ver lo que pasa en cualquier parte del mundo como si estuvieras allí!»
+c11m25|Pascal «Bien... Veamos ahora mismo el alcance de los daños.»
+c11m26|<10:0C>Pascal «¡Oh! ¡Qué horror...! ¡La gente de nuestro pueblo también se ha convertido en hombres pulga...!»
+c11m27|Arquímedes «Parece que en un instante el Rayo Mijicyber se ha extendido por todo el mundo... Todos los que estaban al aire libre se han convertido en hombres pulga...»
+c11m28|Pitágoras «Por desgracia, parece que el plan del Dr. Makamaka ha tenido éxito... ¿Vamos a sucumbir ante su ambición...?»
+c11m29|Arquímedes «¿Eh? ¿Y eso...?»
+c11m30|Pitágoras «¡¿Q-qué es eso?!»
+c11m31|Democlaus «Hmm... Parece que solo aquí hay una barrera especial... Ahí hay algo...»
+c11m32|
+c11m33|Pascal «¡¿N-no será este... el Valle Demoníaco del que solo hablan las leyendas?!|¡Que el Valle Demoníaco exista de verdad...!»
+c11m34|Arquímedes «¿Estará ahí... el Dr. Makamaka? ¿? ¿?»
+c11m35|Pascal «¡Eso es! ¡Seguro que sí! ¡El Dr. Makamaka está en el Valle Demoníaco!»
+c11m36|<10:0C>Pascal «¡<07>! ¡Ya no hay tiempo que perder! ¡Mientras no derrotemos al Dr. Makamaka, los hombres pulga no volverán a la normalidad!»
+c11m37|<07> «¡¡¡¡!!!!»
+c11m38|<10:07>Cynthia «¡Por fin la batalla final!»
+c11m39|<10:0C>Pascal «Pero el Dr. Makamaka tiene capacidades sobrehumanas y un corazón demoníaco... ¡<07>! Vosotros cuatro solos no podréis con él...|¡Reunid a compañeros que odien el mal y deseen la paz!»
+c11m40|<10:05>UruUru Boy «¡Entendido! Iré a buscar a Masa, a Johnny y a <08>. ¡Si unimos fuerzas, seguro que venceremos al Dr. Makamaka!»
+c11m41|<10:06>Michi «¡Bien! ¡Pues nosotros iremos delante a explorar!|¡UruUru Boy! ¡Nos vemos en la entrada del Valle Demoníaco!»
+c11m42|<10:0C>Pascal «¡Amigos! ¡El Valle Demoníaco está al noreste de la ciudad de Monte Chicago!»
+c11m43|<10:05>UruUru Boy «¡Entendido! <07>... perdona, pero me llevo prestado el UruUru Móvil. ¡Hasta luego!»
+c11m44|<10:0C>Pascal «¡Ah, sí, <07>! ¡Llévate este «Monitor Mundial»!|¡La paz del mundo depende de vosotros! ¡Mucho ánimo!»
+c11m45|Milano «¡Eh, tú, humano! Volvía a la isla del norte con un «tofu frito» que he robado, ¡pero me he quedado sin fuerzas y ya no puedo volar! Mira, aquí estoy descansando encima del «tofu frito». ¡Empújame hasta la isla del norte...!»
+c11m46|Milano «¡Gracias, humano! Ya estoy harto de robar «tofu frito».|¡Os regalo este «tofu frito»! ¡Adiós!»
+c11m47|«¡Kyaaa! ♥ ¡Tofu frito, mi plato favorito! ¡Kon, kon!»
+c11m48|Zorra «¡Vaya, nos han descubierto! ¡El señor Drakue nos va a reñir! ¡Kyaaa! ¡Qué desastre!»
+c11m49|«¡Puaaah! ¡Esas mujeres eran zorras! ¡Me la han jugado bien!|Desde que hace mucho mi primer amor me dijo que apestaba a ajo, no puedo hablar delante de las chicas. ¡Ese Drakue!|¿Fuiste tú quien desenmascaró a las zorras? ¡Muchas gracias! ¡Soy el Gran Dios Ajo! ¡Bien! ¡Te concederé mi bendición! Puede que ya no ligues con las chicas, pero te da igual, ¿no? ¡Bufaaaaaaah!»
+c11m50|Gran Dios Ajo «Ahora todo vuestro cuerpo apesta a ajo. ¡Venced a Drakue como es debido!»
+c11m51|«Soy el General Enmascarado, que juró lealtad eterna al Líder Makamaka. Más allá está el Valle Demoníaco... ¡Pero no os dejaré pasar!|¡Ven, Drakue el vampiro!»
+c11m52|«¡Soy Drakue el vampiro! ¡Vosotros no podéis romper la leyenda de Drácula...! ¡Ese tufillo a ajo no me hace ni cosquillas!»
+c11m53|Drakue «¡A-agh...! Creía que Drakue era el mejor y el más fuerte... Que rompan la leyenda de Drácula... ¡Q-qué rabia...! ¡Agh! ¡Agh...!»
+c11m54|General Enmascarado «¡Je, je! ¡No lo haces mal, <07>, guerrero de la leyenda! ¡Pero no te dejaré cruzar el Valle Demoníaco! ¡Muere, <07>!»
+c11m55|<07> «...¡¡¡!!!»
+c11m56|<10:06>Michi «¡<08>! ¡¿P-por qué...?!»
+c11m57|<10:07>Cynthia «¡<08>!»
+c11m58|<10:08>Michael «¡¿Q-qué significa esto?! ¡¿El General Enmascarado era <08>...?!»
+c11m59|<08> «He descubierto... el terrible destino de mi vida anterior... Mi vida anterior, la tribu Nyabanyaba... era una tribu demoníaca que hace cientos de millones de años destruyó a la tribu Shabashaba y sumió el mundo en la oscuridad...|Yo era su «princesa Remia». Y la vida anterior del Dr. Makamaka también era de la tribu Nyabanyaba... Dicen que nadie escapa al destino de su vida anterior...|¡<07>! ¡Eres mi enemigo jurado desde mi vida anterior...!»
+c11m60|«¡Jia, ja, ja, ja!»
+c11m61|«Cuánto tiempo, amigos. ¡Soy yo! El dueño del Hotel Red Prince. Pero esa no es mi verdadera forma...»
+c11m62|«En realidad soy Nebaba, el médium del Imperio Makamaka.|Todo es cosa del profundo, profundísimo destino de las vidas anteriores.|La señorita <08> ha despertado al mal y ha jurado lealtad al Dr. Makamaka.|Los 3 que están en el calabozo también los capturó Drakue por orden de la señorita <08>. El destino de las vidas anteriores se repite. Aunque haya perdido contra ti, el corazón de la señorita <08> no cambia. ¡Jia, ja, ja! ¡Jia, ja, ja!|Bueno, seguiré con mis investigaciones de vidas anteriores. ¡Jia, ja, ja! ¡Jia, ja, ja!»
+c11m63|Nebaba «¿Eh? Vaya, habéis dado con este sitio. ¡Pero vuestra vida acaba aquí!»

@@ -1,0 +1,202 @@
+field000|«
+field001|«Pero no hubo respuesta.»
+field002|«Pero no había nada.»
+field003|«Pero no pasó nada.»
+field004|«<09> mira el suelo.»
+field005|«<09> y cía.⏎ miran el suelo.»
+field006|«<09> abre el cofre.»
+field007|«<09> y cía.⏎ abren el cofre.»
+field008|«<09> mira el armario.»
+field009|«<09> y cía.⏎ miran el armario.»
+field010|«<09> mira en la caja.»
+field011|«<09> y cía.⏎ miran dentro de la caja.»
+field012|«<09> examina el cofre⏎ con mucho cuidado.»
+field013|«<09> y cía. examinan⏎ el cofre con cuidado.»
+field014|<10:02><08> «Pesa un poco, pero⏎ me llevo yo: 
+field015|.»
+field016|<10:03>Johnny «Yo me llevo:⏎ 
+field017|.»
+field018|<10:04>Masa «¡Venga! Me llevo:⏎ 
+field019|.»
+field020|<10:05>UruUru Boy «Yo me llevo:⏎ 
+field021|.»
+field022|<10:06>Michi «Yo te llevo:⏎ 
+field023|.»
+field024|<10:07>Cynthia «Yo te llevo:⏎ 
+field025|.»
+field026|<10:08>Michael «Qué remedio.⏎ Me llevo: 
+field027|.»
+field028|:⏎ 
+field029| y cía.:⏎ 
+field030| ¡encontrado!»
+field031| ¡obtenido!»
+field032| plata
+field033| ¡llamado!»
+field034| ¡usado!»
+field035| recupera⏎ <47><4F> 
+field036| recupera⏎ <53><4F> 
+field037|.»
+field038|al máximo.»
+field039| ya no está envenenado.»
+field040| se cura del resfriado.»
+field041| está sano otra vez.»
+field042|«¡No puedes llevar más!»
+field043|«<09> se rinde⏎ y lo deja en su sitio.»
+field044|«<09> y cía. se rinden⏎ y lo dejan en su sitio.»
+field045|«Pero no ponía nada.»
+field046| recibe: 
+field047|.»
+field048| y 
+field049|⏎ intercambiados.»
+field050| no se puede tirar.»
+field051| se tirará.⏎ ¿Seguro?»<04>
+field052|«Pero no tuvo efecto.»
+field053|«Bienvenido. Aquí vendemos⏎ objetos y accesorios.⏎ ¿Qué desea?
+field054| ¿Qué va a ser?
+field055| ¿Cuál quiere?
+field056| ¿De quién le compro?
+field057| ¿Cuántos quiere?
+field058| ¿Quién lo llevará?
+field059|, ¿verdad?⏎⏎⏎
+field060| plata en total.⏎ ¿De acuerdo?<04>
+field061| ¿Cuántos vende?
+field062| plata le doy.⏎ ¿De acuerdo?<04>
+field063| ¿Algo más?
+field064| Muchas gracias.⏎ Le esperamos de nuevo.»
+field065|«¡Abracadabra patachín!⏎ Todos tenemos una vida⏎ anterior. Nadie escapa⏎ a su destino. Y esa vida⏎ será una gran fuerza.⏎⏎
+field066| ¡Oh! ¡Tú!⏎ 
+field067| te llamas, ¿eh?⏎ Veré tu vida anterior.⏎ ¡Abracadabra patachín!⏎ ..........................⏎ Tu vida anterior es...⏎
+field068|
+field069| Tu vida anterior te dará⏎ su fuerza desde ahora.⏎⏎
+field070| Bueno, ¿qué deseas?
+field071| Despertaré vuestro flojo⏎ espíritu y os devolveré⏎ la fuerza para luchar.⏎ ¡Abracadabra patachín!⏎
+field072| se recupera del K.O.⏎⏎⏎
+field073| ¿Quieres guardar tu vida?<04>
+field074| Bien. Es bueno guardar⏎ a menudo.»
+field075| Muy bien. Queda guardado.⏎ ¿Seguirás el viaje?<04>
+field076| Bien. Ve con cuidado.»
+field077| Bien. Descansa.»
+field078|, mantén pulsado RESET⏎ mientras apagas.⏎ Si no, se podría⏎ borrar lo guardado...
+field079| Eres el príncipe Charme⏎ de la tribu Shabashaba,⏎ de hace 300 millones⏎ de años.⏎
+field080| Eres la princesa Remia⏎ de la tribu Nyabanyaba,⏎ de hace 300 millones⏎ de años.⏎
+field081| Eres Kirakudes, filósofo⏎ que antaño vagaba⏎ por muchas tierras.⏎
+field082| Eres Kyoshiro, el samurái⏎ que antaño dominó⏎ el camino de la espada.⏎
+field083| Eres UruUru King, que⏎ luchaba día y noche⏎ por la paz del universo.⏎
+field084| Eres Nastasha, enfermera⏎ que antaño dedicó⏎ su vida a cuidar a otros.⏎
+field085| Eres la princesa Chiyo,⏎ gran campeona de sumo⏎ de una isla del sur.⏎
+field086| Eres Corneore, el capo⏎ de la mafia conocido⏎ en todo el mundo.⏎
+field087| Pues ve con cuidado.»
+field088| ¿Qué? No hay nadie.⏎ No te burles de un viejo.⏎⏎
+field089|⏎⏎
+field090| no puede llevarlo.⏎⏎⏎
+field091| Vaya, parece que no le⏎ llega el dinero.⏎⏎⏎
+field092|«Bienvenido. Aquí vendemos⏎ armas y ropa.⏎ ¿Qué desea?
+field093| no puede equiparlo.⏎ ¿De acuerdo?<04>
+field094|«Bienvenidos.⏎ Cuesta 
+field095| de plata⏎ por persona.⏎ Son ustedes 
+field096|,⏎ en total 
+field097| de plata.⏎⏎ ¿Se quedan a dormir?<04>
+field098| Vaya. No se esfuercen⏎ demasiado, ¿eh?...»
+field099| Que descansen.»
+field100| Vaya, no les llega.⏎ Pobrecitos, por esta vez⏎ les dejo dormir.⏎
+field101| .........................⏎ .........................⏎ .........................⏎ ¡¿Qué?! ¡¿Sin dinero⏎ y quieres dormir aquí?!⏎ ¡Lávate la cara!»
+field102|«¿Han dormido bien?⏎ Pues tengan cuidado.»
+field103| «Solo se pueden llevar⏎ 9 objetos de cada tipo.»
+field104|«¿Qué quieres que mire?»
+field105|«Hmm, hmm... Así que este⏎ 
+field106|: 
+field107|⏎ es lo que miro, ¿eh?...»
+field108|«Esto: 
+field109|⏎ al equiparlo...⏎⏎
+field110| Ataque: +
+field111|⏎ Defensa: +
+field112|⏎ Velocidad: +
+field113|⏎ ¡suben así!⏎
+field114| Contra el fuego: 
+field115| Contra el frío: 
+field116| Contra la elect.: 
+field117| Contra la mente: 
+field118|débil⏎
+field119|normal⏎
+field120|bastante⏎
+field121|fuerte⏎
+field122| ¡esa resistencia tiene!
+field123|«¡Ooooooooh!»⏎⏎⏎
+field124|«¡Y además este⏎ 
+field125|⏎ ¡aún tiene poder oculto!⏎⏎ Si quieres, por 
+field126| Ya veo...⏎ Quería trastearlo...
+field127| ¡¿Cómo?!⏎ ¡¿No te llega la plata?!⏎ Qué pena...
+field128| plata⏎ despierto su poder. ¿Eh?»<04>
+field129| Bien...⏎⏎⏎
+field130|⏎      
+field131|⏎ ¡ha renacido!»⏎⏎ Ahora 
+field132| ¡Vuelve cuando quieras!
+field133| es tuyo.⏎ ¡Úsalo bien!»
+field134|«¿Qué? ¿Os han aniquilado?⏎ Bueno, una o dos veces⏎ le pasa a cualquiera...»
+field135|«¡Oh! ¿Otra vez por aquí?⏎ No hagáis locuras.»
+field136|«Mira que venís veces.⏎ Ya van 
+field137| veces.»
+field138| Un momento...⏎ Eso no puedo comprarlo.⏎ Elija otra cosa.
+field139|Objetos
+field140|Armas
+field141|Ropa
+field142|Accesorios
+field143| ¡Uachooo!⏎
+field144| ¡Hoataaa!⏎
+field145| ¡Hoehoeee! ..........¡Ugh!⏎ «
+field146|
+field147|hombre
+field148|mujer
+field149| 
+field150|⏎ ya no puede luchar.»
+field151|«Gracias por venir. Aquí⏎ guardamos su equipaje.⏎ ¿Qué desea hoy?
+field152| ¿Qué quiere dejar?
+field153| ¿Qué quiere sacar?
+field154| Le esperamos de nuevo.»
+field155| ¿Algo más?
+field156| ¿Cuántos?
+field157| Sí. Queda guardado.
+field158| Lo siento, no podemos⏎ guardar más de 
+field159|.
+field160| No guardamos nada de eso.
+field161| ¿Quién lo llevará?
+field162| Lo siento,⏎ 
+field163| no puede llevarlo.
+field164| ¡Sí! Aquí lo tiene.
+field165| Riiing... riiing...⏎ riiing... ¡clic!⏎«¡Sí! Servicio a domicilio⏎ del depósito.⏎ Entendido. ¡Vamos ahora!»
+field166| Riiing... riiing...⏎ riiing... ¡clic!⏎«El número marcado no está⏎ disponible por decisión⏎ del cliente.»
+field167| Anotado en la libreta.
+field168| <07> y sus 7 compañeros
+field169| por fin lograron frustrar
+field170| la ambición de Makamaka...
+field171| Al desaparecer Makamaka,
+field172| al mismo tiempo
+field173| su castillo se derrumbó...
+field174| y su siniestra figura
+field175| ya no existe en este mundo...
+field176| El Imperio de Makamaka,
+field177| que aterrorizó al mundo,
+field178| desapareció sin rastro...
+field179| Los científicos del mundo
+field180| reunidos en Saien
+field181| con el Dr. Pascal...
+field182| con la ecuación de Yan
+field183| hallaron el Rayo Mijicyber
+field184| y lo dieron todo
+field185| por encontrar el remedio...
+field186| La gente que por desgracia
+field187| fue convertida en pulga...
+field188| gracias a sus esfuerzos
+field189| pudo recuperar
+field190| su forma original...
+field191| padres de <07> incluidos...
+field192| La ciudad recobró su vida,
+field193| y del rostro de la gente
+field194| se borró el miedo...
+field195| y volvió la sonrisa...
+field196| Gracias a un joven valiente
+field197| y sus 7 compañeros,
+field198| el mundo se salvó...
+field199| Y pasó un año...
+field200| iban a celebrarse
+field201| tres bodas...

@@ -1,0 +1,64 @@
+c14m00|«¡Ah...!»
+c14m01|«¿N-no seréis de la tribu Nyabanyaba? ¡¿Qué?! ¡¿Que venís del futuro?!»
+c14m02|«¿Cómo...? ¡Usted! Se parece un poco a nosotros, la tribu Shabashaba...»
+c14m03|«¡Nosotros, la tribu Shabashaba, estamos en guerra con la tribu Nyabanyaba!»
+c14m04|«Vivíamos tranquilos y en paz... pero un día la tribu Nyabanyaba nos invadió de repente...»
+c14m05|«¡Los Nyabanyaba son unos ogros! ¡Unos demonios! ¡Si ganan, el mundo quedará a oscuras!»
+c14m06|«Ojalá la guerra acabe pronto...»
+c14m07|«Dicen que el príncipe Charme huyó a algún sitio en cuanto empezó la guerra.|¡Menudo príncipe cobarde!»
+c14m08|«¡Con un príncipe cobarde como Charme, es normal que perdamos contra los Nyabanyaba!»
+c14m09|«Los Nyabanyaba tienen una princesa llamada Remia. ¡Esa princesa Remia es el origen del mal!»
+c14m10|«El castillo de los Nyabanyaba está muy al sur de aquí.|Allí están el padre y la hija demoníacos: el «rey Dorya» y la «princesa Remia»...»
+c14m11|«Este animal es «Saizo», la mascota preferida del rey.»
+c14m12|«¡Soy Saizo!»
+c14m13|«¿Cuándo atacarán los Nyabanyaba este castillo...? ¡Debemos luchar aunque nos cueste la vida!»
+c14m14|«Me cambiaré de calzoncillos, por si muero en la batalla...»
+c14m15|«¿Dónde estará el príncipe Charme...? ¿Vivo... o muerto...?»
+c14m16|«Olvidemos al príncipe Charme, que huyó... ¡Lucharemos solo los que quedamos...!»
+c14m17|«¡El «rey Dorya» y la «princesa Remia» de los Nyabanyaba son un padre y una hija demoníacos...!»
+c14m18|«La princesa Remia es una mujer diabólica. Traicionar así a nuestro príncipe Charme...»
+c14m19|«Q-qué rabia... ¿Vamos a perecer ante la ambición de los Nyabanyaba...?»
+c14m20|«Nuestro «rey Garon» resultó herido en la batalla y está postrado en cama.»
+c14m21|«¡¿Qué?! ¡¿Que el príncipe Charme es un cobarde?! ¡De ninguna manera!|¡El príncipe Charme es nuestro héroe! ¡El guerrero más fuerte de los Shabashaba!|Pero se fue al campo de batalla del sur y no se sabe nada de él... Ni siquiera si está vivo o muerto...»
+c14m22|«Soy Garon, rey de los Shabashaba. No entiendo por qué nos han invadido los Nyabanyaba... Yo siempre he deseado la paz. Tengo una carta que lo dice. ¡Viajero! Te pido que lleves esta carta al rey Dorya de los Nyabanyaba.»⏎<04>
+c14m23|Vieja Bofetones «¡Ugh...! ¡Q-qué agobio! ¡No puedo salir!»
+c14m24|«¡Oh! Esto sirve perfectamente de remo. Así podréis cruzar el mar. ¡Venga, subid...!»
+c14m25|Donburi «Así ya no se os hinchará la cara. ¡Si vencéis a la Vieja Bofetones, seguro que la cara de todos en la ciudad vuelve a la normalidad!»
+c14m26|Donburi «¡Buaaah! ¡Soy Donburi! ¡He oído una melodía preciosa y me he despertado! Pero me ha vuelto a entrar sueño, así que hasta luegooo...»
+c14m27|«¡Ahora mismo, arriba, se celebra la boda del príncipe Charme y la princesa Remia!»
+c14m28|«¡Dicen que vosotros salvasteis al príncipe Charme! ¡Muchísimas gracias!»
+c14m29|«¡Makamaka es un ogro! ¡Un demonio! ¡Si sigue vivo, el mundo quedará a oscuras!»
+c14m30|«¡Qué bien que haya acabado la guerra!»
+c14m31|«¡Ay! ¡Qué malentendido más grande! ¡Llamar cobarde a un príncipe tan admirable como Charme!»
+c14m32|«Nunca he visto un guerrero tan valiente como el príncipe Charme... Seguro que se convertirá en leyenda y hablarán de él en el futuro...»
+c14m33|«El valiente príncipe Charme... la bondadosa princesa Remia... ¡Hacen muy buena pareja!»
+c14m34|«¡Cuida bien de Saizo!»
+c14m35|«Todo era una conspiración de Makamaka, el consejero de los Nyabanyaba...»
+c14m36|«Ahora nuestro país vivirá en paz...»
+c14m37|«¡Viva el príncipe Charme! ¡Viva la princesa Remia!»
+c14m38|Charme «Gracias, <07>. Te daré mi «Espada Dorada». Con ella, te brotará el valor para luchar contra el mal.»
+c14m39|Remia «Gracias, <07>. Te daré la «Piedra de Luz» que siempre llevaba conmigo. Si la contemplas, nacerá en ti la fe.»
+c14m40|Garon «¡Yo también os haré un regalo!»
+c14m41|Garon «Es mi mascota, Saizo, cruce de elefante y rinoceronte. Es más rápido de lo que parece. A su lomo caben varios, ¡así que es muy práctico para viajar!»
+c14m42|Saji «¡<07>! Gracias a ti hemos frustrado la ambición del consejero Makamaka. ¡Muchísimas gracias!»
+c14m43|Garon «¡Oh, buen trabajo! ¡Vamos, felicitad a Charme y a los demás!»
+c14m44|Remia «Gracias, <07>.»
+c14m45|Charme «Gracias, <07>.»
+c14m46|«¡Grrr...! ¡Malditos Nyabanyaba...!»
+c14m47|«A-a este paso, nuestra tribu Shabashaba será aniquilada...»
+c14m48|«Antes de morir, quiero darme un buen atracón...»
+c14m49|«¡Odio a la princesa Remia de los Nyabanyaba...! ¡Fue la prometida de nuestro príncipe Charme y aun así nos invade...!»
+c14m50|«¿Qué es esa nota? A ver... ¡Mmm! Es un mensaje cifrado del Dr. Pascal. Lo descifraré enseguida.|«Me ha capturado el Imperio Makamaka y escribo esto en secreto.|Parece que me llevan a un castillo del Imperio Makamaka llamado el castillo siniestro.|Está al otro lado de las montañas al sur del lago Tera.»|La nota termina aquí... ¡Esto es grave!»
+c14m51|«¡Ja, ja, ja! ¡La victoria de los Nyabanyaba ya es segura!»
+c14m52|«Nuestro rey Dorya y la princesa Remia son los dignos conquistadores de este mundo...»
+c14m53|«¡Dicen que Garon, el rey de los Shabashaba, está a punto de palmarla...!»
+c14m54|«¡Malditos Nyabanyaba! Matar a un niño... ¡Agh!»
+c14m55|«Ugh... ¡Malditos Nyabanyaba...! ¡Agh!»
+c14m56|«Los Nyabanyaba nos tenían como rehenes...|Nos dijeron que nos soltarían y de repente... ¡Agh, agh!»
+c14m57|«Somos las almas errantes de los monjes asesinados hace cientos de millones de años por el consejero Makamaka... Aún no podemos descansar en paz...»
+c14m58|«El poder de las vidas anteriores es inmenso. Para despertar vuestro poder, visitad cada uno vuestra vida anterior...»
+c14m59|«El castillo de Makamaka está cubierto por una barrera electromagnética... ¡Para romperla, pedid ayuda al poder del Fénix!»
+c14m60|«En la época de esplendor de los Shabashaba, en el cabo al oeste de nuestro templo, aparecerá el «Barco de la Reencarnación»... ¡Recitad el conjuro!»
+c14m61|«Aunque nuestros cuerpos se pudran, el alma no muere... Escribimos el «Libro de la Reencarnación» y lo enterramos en el cabo al oeste de este templo...»
+c14m62|«Con el Barco de la Reencarnación, cada uno podrá visitar la época de su vida anterior...»
+c14m63|«¡No te conozco! ¡Largo! ¡Largo!»

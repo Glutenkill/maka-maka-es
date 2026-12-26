@@ -1,0 +1,64 @@
+c13m00| «Los combates están suspendidos»
+c13m01|«Con todo el mundo convertido en hombres pulga ya no puede haber combates...»
+c13m02|«¡Hip... hip...! ¡Dadme licor! Aunque no lo parezca, antes fui campeón de combate... Solo con oír «Rad el Ogro», todos se acobardaban...»
+c13m03|«Esta es la mansión del señor Michael. ¡El señor Michael no recibe a nadie!|¿Eh? ¿Es usted un conocido suyo? ¡Disculpe! ¡Pase, pase!»
+c13m04|Michael «¡Oh! ¡<07>! ¡Bienvenido!»
+c13m05|Michael «¡Maldita sea! ¡Me hierve la sangre solo de recordarlo!|¡Los del Imperio Makamaka que cruzaron el monte del noreste me dejaron la cara así! ¡Me han humillado dos veces...! ¡La próxima vez no se lo perdono!|Por cierto... ¿sabes dónde está la Vieja Bofetones? Ella podría devolverme la cara a la normalidad. ¿Qué? ¿Que es el remo de tu barco? Hmm... Perdona, pero lleva el barco al embarcadero de Sanport. ¡Nosotros iremos delante a esperarte!»
+c13m06|«¡Todos se han convertido en hombres pulga!»
+c13m07|«Este mundo se acaba... Dios nos ampare... Dios nos ampare...»
+c13m08|«¡L-los clientes se han convertido en pulgas...! Ay, ¿qué hago ahora...?»
+c13m09|Dueña «Ay... Que de verdad pasen cosas tan terribles...»
+c13m10|«¡Masa salió corriendo diciendo que iba a buscaros!»
+c13m11|Arquímedes «¡<07>, «guerrero de la leyenda»! ¡Puede que este sea tu destino! ¡Te confiamos el mundo!»
+c13m12|Democlaus «Siento exponeros siempre a vosotros al peligro... Pero nosotros no podemos hacer nada.»
+c13m13|Pitágoras «Habéis luchado con valentía hasta ahora... ¡Confío en que lo lograréis!»
+c13m14|Lorenz «¡No os confiéis!»
+c13m15|Hubble «¡El Valle Demoníaco es un lugar que la humanidad aún no ha pisado! ¡Tened muchísimo cuidado!»
+c13m16|«Iba paseando fuera de la aldea y un caballero con capa me atacó de repente... Y cuando desperté tenía e-esta cara... ¡Buaaa!»
+c13m17|«¡E-es obra de Drakue! ¡Obra de Drakue el vampiro!»
+c13m18|«¡Ugh...! Me libré de convertirme en hombre pulga porque estaba en casa... ¡y por culpa de Drakue me he quedado con esta cara!»
+c13m19|«Drakue vive chupando la sangre de la gente... A todos a los que les chupa la sangre se les queda esta cara...»
+c13m20|«¡Odio a Drakue! Antes de tener esta cara, me llamaban Miss Kansas...»
+c13m21|«Dicen que Drakue el vampiro vive en un castillo llamado «Castillo Tenebroso», a la entrada del valle... Sin pasar por ese castillo no se puede entrar en el Valle Demoníaco...»
+c13m22|«Según la leyenda, Drakue odia el ajo...»
+c13m23|«Saliendo de la aldea hacia el sur han abierto un hotel nuevo. ¡Como acaba de abrir, dan muy buen servicio!»
+c13m24|«Lo de al lado es el santuario de Inari, dedicado a los zorros.»
+c13m25|«Tengo que ofrecerle a Inari su plato favorito, el «tofu frito»...»
+c13m26|«Dicen que el milano tiene el nido en el islote del norte. Seguro que tenía hambre y por eso se llevó el «tofu frito».»
+c13m27|«¡Un milano me ha robado el «tofu frito»!|Ese maldito pájaro se fue volando hacia el norte...»
+c13m28|«Hmm... Dicen que en el Imperio Makamaka hay quien va y viene entre la época de las vidas anteriores y la actual. ¿Será verdad?»
+c13m29|      «Aldea de Kansas»
+c13m30|«¡Bienvenidos al Hotel Red Prince! Acabamos de abrir.|¡Con nuestra oferta especial, solo 1 plata la noche, así que quédense!»
+c13m31|«Ayer... vi a gente entrando y saliendo de un árbol en la pradera del sureste. Daban vueltas y más vueltas alrededor del árbol...»
+c13m32|«La conejita del mostrador es guapa, pero... se maquilla demasiado...»
+c13m33|«¡Y-y-yo todavía... n-no he recibido nada!»
+c13m34|«Para usted, doctor... ♥»
+c13m35|«¡Uaaah! ¡¿Quiénes sois?! ¡E-estorbáis en la consulta, fuera!»
+c13m36|«D-doctor... Me encuentro mal...»
+c13m37|«¡Venga! ¡Te compro lo que quieras!»
+c13m38|«Oye, jefe... ♥ Quiero un collar de diamantes. ♥»
+c13m39|«¡Eh, humano! Somos un matrimonio de milanos.»
+c13m40|«Quiero mucho a mi marido. ¡Ji, ji! ♥»
+c13m41|«¿Adónde se habrá ido mi marido?»
+c13m42|«¡Eh, humano! Gracias por lo del otro día.»
+c13m43|«Gracias por salvar a mi marido. ¡Ji, ji! ♥»
+c13m44|«¡Oh...! Hacía mucho que nadie visitaba esta aldea.»
+c13m45|«¡A que no esperabais encontrar una aldea en un sitio así!»
+c13m46|«Vivo aquí dentro desde que nací. ¡No sé nada del mundo de fuera!»
+c13m47|«El Gran Dios Ajo del santuario de aquí cerca es muy milagroso. ¡Ay, Gran Dios Ajo!»
+c13m48|«El destino de las vidas anteriores no se puede cambiar. Pero comprobadlo todo con vuestros propios ojos...»
+c13m49|«Nuestros antepasados renunciaron al mundo y fundaron esta aldea escondida.|Gracias a eso, aquí no hay disputas y vivimos en paz.»
+c13m50|«¡Las chicas, delante de su comida favorita, enseguida muestran su verdadera cara!»
+c13m51|«Dicen que Drakue atacó la aldea de Kansas, en la superficie. ¡Si el Gran Dios Ajo despertara, no dejaría que ese Drakue campara a sus anchas!»
+c13m52|«Dicen que últimamente el Gran Dios Ajo no habla con nadie... ¿Será cosa de Drakue? Para entrar en el santuario del Gran Dios Ajo hay que rezarle una oración.|Si lo necesitáis, llevaos el «Libro de Oraciones» de este cofre.»
+c13m53|«El otro día fui a rezarle al Gran Dios Ajo, ¡y dentro del santuario había 4 bellezas! Qué raro. Al Gran Dios Ajo no se le daban bien las mujeres...»
+c13m54|Gran Dios Ajo «......»
+c13m55|«Kon, kon... Kon, kon...»
+c13m56|«Soy el Gran Dios Ajo...»
+c13m57|«¡Draaa! ¡Draaa!»
+c13m58|«¡Kueee! ¡Kueee!»
+c13m59|«¡Uaaah! ¡Qué peste! ¡Apesta a ajo! ¡No hay quien lo aguante!»
+c13m60|«He renunciado a mis amigos, al amor y al nombre de <08>...|¡Capturar a los 3 del calabozo fue la prueba de mi lealtad al Líder Makamaka!|Proteger la puerta del Valle Demoníaco es mi última misión. ¡<07>! ¡Aunque haya perdido, no te dejaré pasar!»
+c13m61|UruUru Boy «¡Lo siento, <07>...! Nos atacaron de repente unos murciélagos y destrozaron el UruUru Móvil... Y a mí me capturaron... Ugh... Qué vergüenza...»
+c13m62|Masa «Vine a buscarte sin haber terminado el entrenamiento, ¡y me han capturado! Ay... Si dominara el «Masamune», esto no habría pasado...»
+c13m63|Johnny «¡Oh! ¡<07>! Quién iba a decir que nos veríamos aquí...|Vine hasta aquí buscando a <08>... ¡y esos tipos me atraparon como a un pardillo!»

@@ -1,0 +1,9 @@
+# Nombres por defecto de los personajes (WRAM $0800+$80*n, datos en ROM 0x30000+$80*n). Máx. 5 letras.
+0|Korum
+1|Eru
+2|Jonny
+3|Masa
+4|Uru-B
+5|Michi
+6|Cyndi
+7|Mike

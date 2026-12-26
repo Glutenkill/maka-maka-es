@@ -1,0 +1,64 @@
+c01m00|«Soy un científico llamado Arquímedes. Voy de camino al congreso mundial de científicos...|¿Qué? ¿Buscáis al Dr. Pascal? ¡Somos amigos desde hace mucho! Solíamos escribirnos cartas en clave.»
+c01m01|«Mi marido es Masa, el cocinero...|Dice que quiere ser el mejor cocinero del mundo y se fue de viaje a entrenar, y no ha dado señales.|El restaurante está cerrado por un tiempo. ¿Estará bien? Es tan atolondrado que me preocupa.»
+c01m02|«¿Eh? ¿Habéis salvado a mi marido Masa? Pues aún no ha vuelto a casa. A ver si vuelve pronto...»
+c01m03|         «Ciudad de Tiramy»
+c01m04|«Yo le esperaré... hasta el día que mi marido vuelva convertido en el mejor cocinero del mundo...»
+c01m05|«¡Esta es la tienda para damas! ¡Vendemos ropa y objetos solo para chicas!»
+c01m06|«¡Ah! ¡La chica guapa y el señor raro del otro día! ¿Encontrasteis a quien buscabais?»
+c01m07|«¡Jo! ¡El científico que estaba en el hotel se ha ido! Ya no podrá ayudarme con los deberes...»
+c01m08|«¡Buaaa! ¡El abuelito Taki no vuelve!»
+c01m09|«En este lago Tera criamos peces junto al viejo Taki. Pero sin él no podemos hacer nada...»
+c01m10|«¡Yo lo vi! ¡Medio avión cayó en mitad del lago con un gran ¡chof!»
+c01m11|«¿Habrá algo dentro de los restos de ese avión?»
+c01m12|«Ahora que lo dices, hace poco vino una muchacha joven que quería examinar los restos del avión...»
+c01m13|«Si tenéis hambre, id a la aldea de Talia, al oeste.|Hay un gran restaurante, ¡y os recomiendo las croquetas! Al viejo Taki le encantan.»
+c01m14|      «Aldea de Tera»
+c01m15|«¡Gracias! ¡Muchísimas gracias por salvar al abuelito Taki!»
+c01m16|«Gracias por salvar al viejo Taki. ¡Los peces también están contentísimos!»
+c01m17|«¡¿Cómo?! ¿Fuisteis vosotros quienes vencisteis a aquel monstruo y salvasteis Talia? Tan jóvenes y tan valientes... Quizá seas la reencarnación del guerrero de la antigua leyenda...»
+c01m18|«Desde que volvió, el viejo Taki odia las croquetas... ¿Por qué será?»
+c01m19|Rey «¡Oh! ¡Mi querido yerno! ¿Dónde te habías metido? Mi adorada Cynthia se fue a buscarte quién sabe adónde. ¡Estoy preocupadísimo...!»
+c01m20|«¡Ay, pobre princesa Cynthia! Cruzarse justo con <07>... ¿Dónde estará ahora?»
+c01m21|«Cuánto tiempo, señor <07>. Me dijeron que el Fénix os había raptado. Me alegro de veros sano y salvo...»
+c01m22|«¡¡Aaaah!! ¡Señor <07>! ¡¿Seguís vivo?! ¡Creía que el Fénix os había devorado!»
+c01m23|«Oye, ¿el mundo de fuera es divertido?»
+c01m24|Fénix «Últimamente tengo el corazón frío y no sé qué hacer.»
+c01m25|«Esta aldea es famosa por lo rica que es su comida, pero...»
+c01m26|«Snif, snif... Nos rebozaron con pan rallado y mira cómo hemos acabado...»
+c01m27|«Con el cuerpo tan blanco me da vergüenza salir de la aldea.»
+c01m28|«Buuuh... Un día apareció de repente la princesa Gourmet del Imperio Makamaka, y lo demás ya lo ves... Así hemos quedado...»
+c01m29|         «Aldea de Talia»
+c01m30|«Snif, snif, snif...»
+c01m31|«Si creéis que esto traerá la paz, estáis muy equivocados.|El Gran Rey Glotón no se quedará quieto... Debe de estar furioso...»
+c01m32|«Gracias. Gracias a vosotros he recuperado mi forma.»
+c01m33|«¡Qué bien! Por fin podré salir de la aldea.»
+c01m34|«¡Gracias, viajeros!»
+c01m35|«¡Ay, qué miedo pasé! Creía que me iban a comer.»
+c01m36|«¡Los secuaces de la princesa Gourmet han huido de la aldea! ¡Y todo gracias a vosotros!»
+c01m37|«El Gran Rey Glotón tiene una fuerza bestial. ¡A nosotros nos tumbaría de un solo pedo!»
+c01m38|«El castillo del Gran Rey Glotón está al sureste de esta aldea.|Pero ahora estará arrasando otras ciudades en busca de comida.»
+c01m39|«Seguiré esforzándome en la cocina. Si os apetecen unas buenas croquetas, ¡pasaos por aquí!»
+c01m40|«¡Nos habéis salvado! ¡Muchísimas gracias! ¡Eres increíble!»
+c01m41|«Soy un glóbulo rojo. Por aquí se va al intestino, pero mejor que os digieran un poco más...»
+c01m42|«Soy un glóbulo rojo. En alguna pared hay un vaso sanguíneo que lleva al corazón.»
+c01m43|«Soy un glóbulo rojo. El agujero de aquí cerca es un vaso sanguíneo que lleva al corazón.»
+c01m44|«Soy un glóbulo rojo. Esto es el corazón... Si vais al fondo, podréis recuperar fuerzas.»
+c01m45|<10:04>«¡Toma ya! ¡Soy Masa, el cocinero! ¡Estoy de viaje para convertirme en el mejor cocinero del mundo! ¡Jamás pensé que me pasaría esto en Talia, la aldea de la buena mesa!»
+c01m46|«Soy Taki, un viejo que cría peces en el lago Tera... Vine a comer croquetas y me han convertido en croqueta. Qué vergüenza...»
+c01m47|«Soy un glóbulo rojo. Examina las lucecitas.»
+c01m48|«Mis queridos cerditos también acabarán en la panza del Gran Rey Glotón...»
+c01m49|«¡No veo al cerdo negro, el plato favorito del Gran Rey Glotón...! ¿Adónde se habrá ido? ¡Esto es grave! Si el rey se entera, se pondrá furioso...»
+c01m50|«Este es el castillo del Gran Rey Glotón. Ahora está muy lejos, buscando cosas ricas que comer.»
+c01m51|«¡Oinc! ¡No quiero que me coman!»
+c01m52|«¡Gracias por vencer al Gran Rey Glotón! Mis cerdos también están contentos.»
+c01m53|«Ya decía yo que el mal nunca triunfa...|De ahora en adelante dedicaré el resto de mi vida a los cerdos.»
+c01m54|«¡Oinc! Seguro que el siguiente en ser devorado soy yo...»
+c01m55|«¡Oinc! ¡Oinc! ¡Somos libres!»
+c01m56|      «Ciudad de Saien»
+c01m57|      «Laboratorio científico»
+c01m58|«¡Qué miedo! Después del desastre, apareció de repente ese castillo siniestro en el pantano al este de la ciudad...»
+c01m59|«¡Yo lo vi! Se llevaban a científicos a ese castillo siniestro... Parece que algunos los habían raptado de muy lejos.»
+c01m60|«¡Qué mal rollo! Alrededor de ese castillo siniestro está oscuro incluso de día. Parece una casa encantada...»
+c01m61|«¡A veces se oye una flauta misteriosa desde lo alto de ese castillo siniestro! Da escalofríos...»
+c01m62|«Dicen que por aquí cerca está el planeta natal de UruUruman. ¿Será verdad?»
+c01m63|«UruUruman es un héroe legendario. Dicen que lucha por la paz del universo...»

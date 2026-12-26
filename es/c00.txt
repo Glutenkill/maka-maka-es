@@ -1,0 +1,64 @@
+c00m00|«¡Ayayay! ¡Se me ha roto la casa...!»
+c00m01|«¡Venga ya! ¡Que se caigan una o dos casas no es nada! ¡Aquí somos gente dura!»
+c00m02|«¡Qué desastre! Terremotos, rayos, incendios, padres furiosos... Movimientos de tierra, clima loco... ¡Nos han caído todas las calamidades de golpe!»
+c00m03|«Soy un profeta. Ha aparecido un ser maligno que llevará este mundo a la ruina. Solo el guerrero de la leyenda podrá salvarlo...»
+c00m04|«¡Qué miedo! ¡Qué miedo! ¡Es el fin del mundo! ¡El apocalipsis! ¡Que la suerte nos proteja!»
+c00m05|«Esta es la casa de la médium. Aquí puedes averiguar tu vida anterior.»
+c00m06|«El Dr. Pascal es el padre de <08>, ¿verdad? Es muy amable, así que te ayudará con lo que sea.»
+c00m07|«El Dr. Pascal, que vive en las afueras, es uno de los cinco mejores científicos del mundo. ¡Un genio!»
+c00m08|«Dicen que el aeropuerto del sureste no sufrió muchos daños.»
+c00m09|«Dicen que si conoces tu vida anterior, puedes usar sus poderes y técnicas. ¿Será verdad...?»
+c00m10|«Si vas a salir del pueblo, cómprate armas y armaduras. Hay tipos muy raros merodeando.»
+c00m11|<08> «¡Ah! ¡<07>! Me lo ha contado Kyusuke, el pájaro mina. Tus padres están en apuros, ¿no? Mi padre, el Dr. Pascal, quizá sepa cómo devolverles su forma.|Pero acaba de irse al aeropuerto. Han convocado de urgencia un congreso mundial de científicos... Si vas ahora mismo, lo alcanzarás.»
+c00m12|<08> «¡<07>! ¡Corre al aeropuerto! ¡Aún llegas a tiempo!»
+c00m13| ¡Atención! Las armas y armaduras no sirven si no te las equipas. ¡Ten cuidado!
+c00m14|         «Pueblo Natal»
+c00m15|«¡Hijo mío! ¡Soy yo! ¡Tu padre!|Nos cayó un rayo encima... y al despertar estábamos así...|¡Buaaa! ¡Quiero volver a ser humano!»
+c00m16|«¡<07>! ¡Soy yo! ¡Mamá! Eres... ¡eres nuestra única esperanza! ¡Haz algo, por favor! ¡Buaaa! ¡Quiero volver a ser humana!»
+c00m17|«Todavía no está preparado.»
+c00m18|«¡Hemos venido a despedir al Dr. Pascal!»
+c00m19|«¿De verdad saldrá el avión?»
+c00m20|«¡Ese de ahí es el famoso Dr. Pascal!»
+c00m21|«¿Sabes? ¡El Dr. Pascal ha alquilado ese avión entero para él! ¡Qué pasada...!»
+c00m22|«Lo sentimos, los billetes de avión están agotados.»
+c00m23|«Enséñeme su billete, por favor.»
+c00m24|«Somos los de Mensajería Hipopótamo Negro. ¡Ay, qué ajetreo, qué ajetreo...!»
+c00m25|Johnny «Bueno, voy a tomarme un descanso...»
+c00m26|Rey «¿Qué tal? ¿Eres feliz? Cuida bien de Cynthia.»
+c00m27|Cynthia «¡Cariño! ♥ ¿Quién es la más bella del mundo? ¿Yo-o?»⏎<04>
+c00m28|<10:07>Cynthia «¡Cariño! ♥ ¡Te quiero! ♥»
+c00m29|Cynthia «¿Eh? No te he oído. ¡Dilo otra vez!»
+c00m30|«Bueno, ya me he puesto las botas... Me echaré una siestecita...»
+c00m31|«Pase lo que pase fuera, esta isla no cambia... Aquí todos viven tranquilos.»
+c00m32|«La chica con la cara más rara de la isla es Sera... Últimamente no se deja ver. ¿Qué le pasará?»
+c00m33|«Cuentan que hace siglos un hombre bajó del cielo. Y que un día volvió a elevarse por los aires...»
+c00m34|«¡Qué suertudo! ¡Casarte con la princesa Cynthia, la más bella de la isla!»
+c00m35|«Ojalá esta vez la princesa Cynthia sea feliz. Al fin y al cabo, es su cuarta boda.|Todos los novios anteriores se suicidaron misteriosamente...|¡Uy, uy, uy...! Eso no debería haberlo dicho...»
+c00m36|«¡Qué susto! ¡Vino volando un pedazo de hierro enorme y explotó de repente! Pero desapareció hacia el mar del sureste. Seguro que se estrelló en otro continente...»
+c00m37|«Sera tiene poderes psíquicos: puede hablar con los animales.»
+c00m38|«Esto es el almacén.»
+c00m39|«¡Qué hombre más afortunado! Poder casarse con la bella princesa Cynthia...»
+c00m40|«Ser el novio de la princesa Cynthia... ¡Qué envidia!»
+c00m41|«Así que tú eres el novio de la princesa... Me fastidia, ¡pero hacéis buena pareja!»
+c00m42|«Zzz...»
+c00m43|«¿Sabes qué? Río arriba hay una pequeña montaña, ¡y dicen que allí vive un ser legendario!»
+c00m44|«Pues verás, de joven naufragué y acabé en esta isla, y aquí me quedé... Al principio me chocó lo diferentes que eran los gustos. Pero la costumbre es terrible. Ahora hasta a mí me parece guapa la princesa Cynthia...»
+c00m45|«¡Yo también quiero salir de la isla y ver mundo!|Pero estamos rodeados de un mar bravo, así que será difícil escapar.»
+c00m46| Has encontrado un testamento enterrado.
+c00m47| Has encontrado un testamento enterrado.|«¡Qué miedo! ¡Esa cara da miedo! ¡La cara de Cynthia da miedo!»
+c00m48| Has encontrado un testamento enterrado.|«No pude soportarlo... Llegué por azar a esta isla y me iban a casar con la princesa Cynthia... Todos dicen que es la más bella de la isla... Al parecer, aquí la belleza es al revés...|Lo que para mí es bello, en la isla es feo... y lo feo, bello...|Cynthia no tiene la culpa... Pero yo no puedo soportarlo... Aquí me quito la vida... ¡Adiós, Cynthia...!»
+c00m49| Has encontrado un testamento enterrado.|«Es un infierno. El matrimonio es un infierno... ¡Buuuh...!»
+c00m50|Fénix «.........................|.........................»| <07> y los demás no entendieron lo que decía el Fénix...
+c00m51|<10:09>Sera «¡Hola! ♥ Gracias por salvarme el otro día...»
+c00m52|«Hmm. Ese Fénix parece muy débil. Si pudiéramos hablar con él, quizá podríamos ayudarle...»
+c00m53|«¡Montado en el Fénix se puede volar a cualquier lugar!»
+c00m54|«¡El Fénix lleva vivo cientos de millones de años!»
+c00m55|«Dicen que en la Cueva del Extravío, más adelante, hay muchos tesoros antiguos.»
+c00m56|«Desde aquel desastre, el mundo se ha vuelto muy peligroso.»
+c00m57|«¡Qué miedo! Vino un tal Gran Rey Glotón del Imperio Makamaka y de repente se adueñó de toda esta zona.»
+c00m58|«El Imperio Makamaka planea conquistar el mundo. ¡Qué miedo, qué miedo!»
+c00m59|«El Gran Rey Glotón tiene una hermana, la princesa Gourmet, y los dos son unos tragones. Dicen que se zampan cualquier cosa...»
+c00m60|«Saliendo del pueblo hacia el suroeste está Talia, la aldea famosa por su cocina. ¡Sus croquetas son lo mejor! Aunque con los tiempos que corren... ¿se podrán comer?»
+c00m61|«Yo vi un pedazo de hierro enorme volando hacia el sur, hacia el lago Tera...»
+c00m62|«¿Usted también busca a ese científico como se llame?|El otro día vino una chica muy guapa y preguntó lo mismo. Creo que se fue hacia el sur.»
+c00m63|«¡Ahora mismo hay un científico de viaje alojado en este hotel!»

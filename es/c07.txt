@@ -1,0 +1,64 @@
+c07m00|«¡Socorro!»
+c07m01|«¡Socorro! ¡Socorro!»
+c07m02|«¡¡Grrraaaah!!»
+c07m03|<10:09>«¡Gracias por salvarme! Soy Sera... Estaba jugando en la cueva y me rodearon los monstruos...»
+c07m04|Sera «Ay, no mires mucho mi cara... Es que soy muy fea... Todos dicen que tengo la cara más rara de la isla...|Normalmente me paso el día charlando con el Fénix, así que si quieres, ¡ven a verme! ¡Hasta luego! ♥»
+c07m05|<10:04>Masa «¡Eh, vosotros! ¡Soy yo, Masa el cocinero! ¡Acabo de volver! ¡Venid a mi casa, os invito a comer! Vendréis, ¿verdad?»⏎<04>
+c07m06|Masa «¡No os cortéis! ¡Soy un hombre de palabra! ¡Nunca olvido un favor! Venga, vendréis, ¿no?»⏎<04>
+c07m07|Masa «¡Eso es! ¡Por aquí! ¡Por aquí!»
+c07m08|Masa «¡Venga, comed sin cortaros!»|«Ñam, ñam, ñam...»
+c07m09|Masa «¡Malas noticias! Parece que el Gran Rey Glotón ha vuelto. Dicen que os está buscando.|Según he averiguado, desde algún punto del castillo del Gran Rey Glotón se puede ir al sur.|Quiero seguir entrenando para ser el mejor cocinero del mundo. ¡Llevadme con vosotros!»
+c07m10|     ¡Masa se une al grupo!
+c07m11|«¿Acabas de volver y ya te vas otra vez?»|<10:04>Masa «¡Pues claro! ¡Mi sueño es enorme! ¡Seré el mejor cocinero del mundo! ¡Tengo que irme a entrenar!»
+c07m12|     ¡Johnny se une al grupo!
+c07m13|Taki «¡Anda, sois vosotros! Gracias por lo de la aldea de Talia...|¿Qué? ¿Queréis ir a los restos del avión?»⏎<04>
+c07m14|Taki «Ya veo... Pues que tengáis buen viaje...»
+c07m15|Taki «Entonces veré qué puedo hacer...»
+c07m16|Taki «¡Eeeh! ¡Mis queridos peces! ¿Me haríais un favorcito...?»
+c07m17|   El viejo Taki habló con los peces del lago...
+c07m18|Taki «¡Estoy harto de croquetas!»
+c07m19|«Bienvenidos al restaurante... Nuestro orgullo son las croquetas. Yo les acompañaré. Antes de comer, purifiquen su cuerpo en la fuente sagrada y luego pasen.»
+c07m20|«Les acompaño a su mesa.»
+c07m21|«Esperen aquí, por favor.»
+c07m22|«¡Ja, ja! ¡Idiotas! ¡Los que se convertirán en croquetas sois vosotros!|¡Allá va!»
+c07m23|Johnny «¡Uaaah! ¡Socorro!»
+c07m24|«¡Princesa Gourmet! ¡Ya están las croquetas!»|Princesa Gourmet «¡Oh! ¡Qué croquetas más calentitas y apetitosas!»
+c07m25|«¡Socorro, <07>! Me han pillado...»
+c07m26|<10:03>Johnny «¡Oh! ¡¿Q-qué es eso?!»
+c07m27|Princesa Gourmet «¡Ah... ah... aaachís!»
+c07m28|«¡<07>! ¡Soy yo! ¡<08>! ¡Tenía muchas ganas de verte...!»
+c07m29|   ¡<08> se une al grupo!
+c07m30|Princesa Gourmet «¡Vaya! ¡Me habéis visto en un momento vergonzoso! ¡Qué rabia! ¡Os haré pedazos!»
+c07m31|Princesa Gourmet «¡Grrr! Antes de morir quería comer otra croqueta deliciosa... ¡Agh...! ¡Agh...!»
+c07m32|<10:04>«¡Uf! ¡Me habéis salvado! ¡Soy Masa, el que está de viaje para ser el mejor cocinero del mundo!|Mi mujer debe de estar muy preocupada. Qué remedio, ¡volveré un momento a Tiramy!|Quiero daros las gracias, así que pasaos un día por mi restaurante. ¡Hasta luego!»
+c07m33|«Gracias a vosotros me he salvado... Soy el viejo Taki, el que cría peces. Me conozco el lago de cabo a rabo.|Los niños me esperan. Yo también volveré al lago Tera.»
+c07m34|«¡So-so-so-socorro!»
+c07m35|Cocinero «Tranquilo. ¡Te freiremos bien crujiente!»
+c07m36|Cocinero «¡Los clientes hambrientos están esperando!»
+c07m37|«¡Oinc! ¡Oinc! ¿Qué? ¿Ya no nos comerá el Gran Rey Glotón?»
+c07m38|«¡Soy el Gran Rey Glotón! ¡Grrr...! ¡¿Fuisteis vosotros quienes vencisteis a mi querida hermana, la princesa Gourmet?! ¡No saldréis vivos de aquí! ¡Por mi hermana! ¡Os haré pedazos y os devoraré!»
+c07m39|Gran Rey Glotón «¡Agh...! ¡E-espléndido...!|¡Agh...! ¡Agh...! Antes de dejar este mundo... quería comerme un cerdo negro...»
+c07m40|«¡Ah! Usted es <07>, ¿verdad?|Esto es una nota que le dejó Johnny.»
+c07m41|«Para <07>... Me he enterado de que rescataste al Dr. Pascal. Ya me encuentro mejor y me han entrado ganas de viajar solo otra vez. ¡A merced del viento! ¡Si nos vemos por ahí, saludos!»
+c07m42|<10:0C>Pascal «¡Oh, <07>! Has tardado. Ya ha empezado el congreso mundial de científicos. Quiero que vosotros también participéis. Venid por aquí...»
+c07m43|Arquímedes «¡Hombre, sois vosotros! Soy Arquímedes, nos vimos en Tiramy.»
+c07m44|<10:0C>Pascal «Bien, continuemos el congreso. Sobre lo que comentaba antes del aspecto de los padres de <07>...»
+c07m45|Arquímedes «¡Mmm! Lo hemos pensado entre todos... pero devolver a la normalidad ese aspecto de pulga de agua... ¡ni con la ciencia moderna es posible!»
+c07m46|<10:0C>Pascal «<07>, al oeste de tu pueblo natal hay una ciudad portuaria. Cruzando el mar, en otro continente, está el monte Atlas. Allí quizá averigües algo. ¡<07>, ve al monte Atlas!|Nosotros seguiremos aquí con el congreso para derrotar al Dr. Makamaka.|Mi invento, el «Cohete Saltarín», te lleva al instante a cualquier ciudad o aldea en la que hayas estado. Si lo llamas fuera de una ciudad, llega enseguida. ¡Muy práctico!|¡Con este «Cohete Saltarín», vuelve primero al Pueblo Natal!»
+c07m47|<10:0C>Pascal «¡Oh, <07>! ¡Soy yo, Pascal! ¡S-socorro!»
+c07m48|<10:02><08> «¡Ah! ¿Ese de ahí no será...?»
+c07m49|«¡Ja, ja, ja, ja, ja! ¡Nadie escapa del Imperio Makamaka!»
+c07m50|<10:05>UruUru Boy «¡Derretiré el hielo del Dr. Pascal! Apartaos, es peligroso. ¡Rayo Shupapaaa!»
+c07m51|Pascal «¡Oh! ¡El hielo se ha derretido! ¡Gracias!»
+c07m52|«¡Ja, ja! ¡No os daré al Dr. Pascal!»
+c07m53|<10:02><08> «¡Papá, qué alegría que estés bien! ♥ ¡Vamos, salgamos todos de aquí!»
+c07m54|<10:05>UruUru Boy «¡D-doctooor!»
+c07m55|<10:05>UruUru Boy «¡Pobrecito...! ¡Ahora mismo derrito el hielo con el Rayo Shupapa! ¡Rayo Shupapaaa!»
+c07m56|<10:0C>Pascal «¡Shocorro! ¡<07>!»
+c07m57|«¡Je, je! ¡Aquí se acaba vuestro viaje!|¡Ahora aparecerá el gran Dekaiken, obra de arte maligna creada por el Líder Makamaka! ¡Que el gran Dekaiken os dé un buen repaso! ¡Je, je, je! ¡Adiós!»
+c07m58|Dekaiken «¡Eh, vosotros! ¡¿Qué hacéis encima de mi cara?!|¡Os voy a matar!»
+c07m59|Dekaiken «¡Agh! ¡Agh! La próxima vez que nazca... naceré de tamaño normal... ¡Agh! ¡Aaagh...!»
+c07m60|<10:0C>Pascal «¡Oh, gracias! ¡Esta vez sí que me habéis salvado de verdad!|¿Cómo? ¿Tus padres...? ¡E-eso es una conspiración del Imperio Makamaka!|Mmm... Lo consultaremos en el congreso mundial de científicos que se celebrará en Saien. Se reúnen los mejores científicos. Quizá averigüen algo. Yo iré por delante. ¡Nos vemos en Saien!»
+c07m61|Johnny «¡Cuidado! ¡Huid todos!»
+c07m62|Masa «¡Eh! ¡¿Qué te pasa, Johnny?!»
+c07m63|<08> «¡Johnny...!»

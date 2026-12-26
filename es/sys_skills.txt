@@ -1,0 +1,114 @@
+skills000|Hielo
+skills001|Hielo x2
+skills002|Megafrío
+skills003|Helador
+skills004|Ventisca
+skills005|Tormenta
+skills006|Cura
+skills007|Cura+
+skills008|Cura gr.
+skills009|Teleport
+skills010|Ahuyenta
+skills011|Sigilo
+skills012|Espadazo
+skills013|Mandoble
+skills014|Big Bang
+skills015|Barrido
+skills016|Destrozo
+skills017|Genocida
+skills018|Pr.eléc.
+skills019|Pr.fuego
+skills020|Pr.hielo
+skills021|Sab.cura
+skills022|Sab.méd.
+skills023|Sab.huir
+skills024|PitoCan
+skills025|PitoAve
+skills026|PitoMono
+skills027|Pinchazo
+skills028|Giradedo
+skills029|Señalar
+skills030|B.calor
+skills031|B.fuego
+skills032|B.magma
+skills033|Llamas
+skills034|Hoguera
+skills035|Incendio
+skills036|Cura+
+skills037|Cura++
+skills038|Cura gr.
+skills039|Antídoto
+skills040|Antigrip
+skills041|Espabila
+skills042|Paraliza
+skills043|Entumece
+skills044|Calambre
+skills045|Teleport
+skills046|Muro
+skills047|Poder x2
+skills048|Tsubame
+skills049|Halcón
+skills050|Ashura
+skills051|Remolino
+skills052|Lunar
+skills053|Torrente
+skills054|Atómico
+skills055|Fotónico
+skills056|Milagro
+skills057|T.hielo
+skills058|T.magma
+skills059|T.mente
+skills060|Plasma
+skills061|Taquión
+skills062|Omega
+skills063|Flojera
+skills064|Blandura
+skills065|Lentitud
+skills066|Barrera
+skills067|Aura
+skills068|Escudo
+skills069|Pod.cura
+skills070|Pod.tele
+skills071|Pod.max
+skills072|Tirita
+skills073|Vendaje
+skills074|Curación
+skills075|Botiquín
+skills076|Hospital
+skills077|Meneíto
+skills078|Suero
+skills079|Vacuna
+skills080|Desfibr.
+skills081|Sedante
+skills082|Embrujo
+skills083|Reposo
+skills084|Ánimo 1
+skills085|Prisa 1
+skills086|Guarda 1
+skills087|Ánimo x
+skills088|Prisa x
+skills089|Guarda x
+skills090|Dopaje
+skills091|Dopaje+
+skills092|Dopaje++
+skills093|Silencio
+skills094|Haya paz
+skills095|Relájate
+skills096|Empujón
+skills097|Empujón+
+skills098|Empujón3
+skills099|Embiste
+skills100|Embiste+
+skills101|Arrollar
+skills102|Pisotón
+skills103|Pisotón+
+skills104|Temblor
+skills105|Tiempo
+skills106|Sal
+skills107|Coqueteo
+skills108|Ráfaga
+skills109|Metralla
+skills110|Colador
+skills111|Mirada
+skills112|Retirada
+skills113|Rematar

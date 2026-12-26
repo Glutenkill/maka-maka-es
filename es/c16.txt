@@ -1,0 +1,64 @@
+c16m00|«El hombre que vino del mar no quiere casarse con la princesa, no sé por qué.|Lo hemos colgado en lo alto para que se le enfríe la cabeza.»
+c16m01|«Poder casarse con la princesa... No hay mejor oferta... ¿Por qué no querrá? ¿Habrá tenido alguna mala experiencia?»
+c16m02|«¿Tú venir del mar?»⏎<04>
+c16m03|«¡No mentir! Pregunto otra vez. ¿Tú venir del mar?»⏎<04>
+c16m04|«En esta isla hay una antigua leyenda...|Un día llegará del mar un héroe. Ese hombre se unirá a la princesa de la isla, la princesa Chiyo... ¡Tú casarte con la princesa Chiyo!»
+c16m05|«¡¡<07>!!»
+c16m06|<10:07>Cynthia «¡Menos mal, cariñín! ♥♥ ¡Ya no te soltaré nunca...!»
+c16m07|«En este torneo, quien venza a 5 rivales gana. Los participantes, por aquí... Pero solo pueden participar mujeres bellas.|¿Alguien quiere participar?»⏎<04>
+c16m08|«Usted no es una mujer bella, así que no puede participar.»
+c16m09|«Pues adelante...»
+c16m10|«¡Primera rival, prepárate!»
+c16m11|«¡Segunda rival, hop!»
+c16m12|«¡Tercera rival, allá voy!»
+c16m13|«¡Cuarta rival, ven aquí, Cynthia!»
+c16m14|«Soy la princesa de esta isla y campeona del último torneo, la princesa Chiyo... ¡Has vencido a 4! ¡Yo soy tu última rival! Vaya... así que eres mi reencarnación. ¡Pero no me contendré...!»
+c16m15|«¡Por poco! Vuelve a intentarlo.»
+c16m16|Princesa Chiyo «He perdido... Yo, que nunca había perdido... ¡Espléndido, Cynthia! Te cedo el «Taparrabos de Oro», la prueba de ser la luchadora de sumo más fuerte.»
+c16m17|Princesa Chiyo «¡Enhorabuena, Cynthia!»
+c16m18|«¡Enhorabuena!»
+c16m19|«El Fénix siempre está volando por el cielo. Montarse en su lomo es imposible.»
+c16m20|«¿El Fénix no se cansará de volar sin bajar nunca a tierra? Dicen que es inmortal, pero ¿podrá volar cientos de millones de años...?»
+c16m21|«¡Ahora mismo la más bella es la princesa Chiyo!|La más fea es Zera.»
+c16m22|«Dicen que ha llegado a la playa una caja muy rara...»
+c16m23|«¡Una caja sospechosa!»
+c16m24|«¡Una caja extraña!»
+c16m25|«¡Una caja que no hay quien entienda!»
+c16m26|«¡¡¡Ah!!!»
+c16m27|«¡Capitán! ¡La caja de antes ha remontado el río hacia las montañas!»
+c16m28|«¡Bien! ¡Todos tras ella!»
+c16m29|Kirakudes «Así que esta es la última parada del viaje... Ja, ja, ja...»
+c16m30|Princesa Chiyo «¡Uhm! ♥ ¡Ah! ♥»
+c16m31|«Me llamo Kirakudes. Vengo de una tierra lejana...|La vida es un viaje... adonde sople el viento... adonde me lleve el corazón...»
+c16m32|Kirakudes «¿Eh...? ¡Tú! ¡Tú también tienes una caja...! ¡Qué casualidad! Dicen que las personas se reencarnan... ¡y era verdad...!|Mi caja se llama la «Caja de Zeus» y solo el mayor sabio de este mundo puede llevarla. Johnny, ¿quieres esta caja?»⏎<04>
+c16m33|Kirakudes «Ya veo... Qué desperdicio.»
+c16m34|Kirakudes «¡Entonces responde a mis 6 preguntas!»
+c16m35|Kirakudes «¡Respuestas espléndidas! ¡Tú podrás llevar esta «Caja de Zeus»!»
+c16m36|Kirakudes «Mmm... ¡Con esas respuestas no puedo darte la «Caja de Zeus»! Es una verdadera lástima...»
+c16m37|Princesa Chiyo «He oído que ha llegado del mar un hombre nuevo...|¡Oh! ¡¿Es ese?! ¡Es mi tipo! ¡Uhm! ¡Ai lof yu! ♥♥♥♥»
+c16m38|«Soy la abuela Zera, a la que llaman la más fea de la isla.|El Fénix legendario vuela cuando su corazón arde. Cuando arde su corazón...»
+c16m39|«A estas termas vienen a entrenar samuráis de todo tipo.»
+c16m40|«El camino de la espada es arduo... Aún os falta mucho.»
+c16m41|«Un samurái, aunque no coma, finge estar saciado... Zzz... Zzz...»
+c16m42|«El célebre cuchillo «Masamune»... ¡Es la espada más fuerte de la historia! ¡El sueño de todos los espadachines!»
+c16m43|«¡Eh! ¡Eh! ¡Eh! ¡¿Es que no veis este tatuaje de flores de cerezo?!»
+c16m44|«¡El samurái Kyoshiro es fortísimo! ¡A los enemigos que se le acercan los parte en dos en un pispás! ¡Dicen que conoce el secreto para dominar el célebre «Masamune»!»
+c16m45|«El señor Kyoshiro también debería estar en este pueblo de termas, ¿adónde habrá ido?|Como al señor Kyoshiro le encantan las mujeres...»
+c16m46|«Soy la dueña de esta posada termal.|Ahora es una posada pequeña, ¡pero algún día la convertiré en una gran posada de renombre...!»
+c16m47|«¡Ji, ji, ji! ¡El señor Kyoshiro es un pillín! ♥»
+c16m48|«Malo... malo... El señor Kyoshiro es malo...»
+c16m49|«Soy Kyoshiro. ¿Queréis algo de mí?»
+c16m50|«Parece que entre vosotros no hay nadie con espíritu de samurái. Ahora estoy muy ocupado. ¡Venga, largo! ¡Largo!»
+c16m51|«Vaya... Ese cocinero parece tener algo de espíritu de samurái. ¡Pero aún está muy verde...! Dependes demasiado de las armas y armaduras. Yo te libraré de ellas. ¡Allá va!»
+c16m52| A Masa le quitaron todo el equipo.
+c16m53|Kyoshiro «Así dejarás de depender de las cosas.|En este pueblo hay una cueva donde se entrena el espíritu del samurái. ¡Vamos, ve!»
+c16m54|Kyoshiro «¿Qué haces ahí parado? ¡Ve a la cueva a entrenar el espíritu del samurái!»
+c16m55|Kyoshiro «Ahora estoy muy ocupado. ¡Venga, largo! ¡Largo!»
+c16m56|«Esta es la cueva donde se entrena el espíritu del samurái.»
+c16m57|«Esta es la cueva donde se entrena el espíritu del samurái. Me lo ha dicho el señor Kyoshiro. ¡Masa, pase usted solo!»
+c16m58|«¿Eh? Masa, lleva armas y armaduras. Así no puede pasar...»
+c16m59|«Oye, guapo... Estarás cansado, ¿no? Ven a descansar un ratito. ♥ ¡Aquí! ¡Aquí!»
+c16m60|Kyoshiro «¡Masa! Parece que tú también has visto la espada del corazón. Ya eres un samurái hecho y derecho...! Ahora podrás dominar el «Masamune».»
+c16m61|Kyoshiro «¡Vamos a calentarnos un poco!»
+c16m62|«¡Enhorabuena, Masa!»
+c16m63| «Esto es la ciudad de Ouedo, en la década de 1880»
